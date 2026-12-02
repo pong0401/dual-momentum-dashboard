@@ -1,101 +1,16 @@
 {
-  "checked_at_utc": "2026-12-01T11:02:36.424173+00:00",
-  "expected_session": "2026-11-30",
+  "checked_at_utc": "2026-12-02T17:41:04.738007+00:00",
+  "expected_session": "2026-12-01",
   "requested": 567,
-  "fresh_symbols": 549,
+  "fresh_symbols": 566,
   "expected_symbols": 567,
   "missing": [
-    "AMD",
-    "AME",
-    "AMGN",
-    "AMP",
-    "AMT",
-    "AMZN",
-    "ANET",
-    "AON",
-    "AOS",
-    "APA",
-    "APD",
-    "APH",
-    "APO",
-    "APP",
-    "APTV",
-    "ARE",
-    "KVUE",
-    "SNDK"
+    "KVUE"
   ],
   "failures": [
     {
-      "ticker": "AMD",
-      "error": "index 36 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "AME",
-      "error": "index 37 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "AMGN",
-      "error": "index 39 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "AMP",
-      "error": "index 40 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "AMT",
-      "error": "index 41 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "AMZN",
-      "error": "index 43 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "ANET",
-      "error": "index 46 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "AON",
-      "error": "index 48 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "AOS",
-      "error": "index 49 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "APA",
-      "error": "index 50 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "APD",
-      "error": "index 52 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "APH",
-      "error": "index 53 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "APO",
-      "error": "index 54 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "APP",
-      "error": "index 55 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "APTV",
-      "error": "index 56 is out of bounds for axis 0 with size 29"
-    },
-    {
-      "ticker": "ARE",
-      "error": "index 57 is out of bounds for axis 0 with size 29"
-    },
-    {
       "ticker": "KVUE",
-      "error": "Missing completed close 2026-11-30"
-    },
-    {
-      "ticker": "SNDK",
-      "error": "Missing completed close 2026-11-30"
+      "error": "Yahoo returned no rows"
     }
   ],
   "status": "blocked"
