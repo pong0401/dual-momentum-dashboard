@@ -1,21 +1,31 @@
 {
-  "checked_at_utc": "2026-12-03T21:40:34.199709+00:00",
-  "expected_session": "2026-12-02",
+  "checked_at_utc": "2026-12-04T11:11:06.223094+00:00",
+  "expected_session": "2026-12-03",
   "requested": 567,
-  "fresh_symbols": 565,
+  "fresh_symbols": 563,
   "expected_symbols": 567,
   "missing": [
     "AES",
-    "KVUE"
+    "KVUE",
+    "SNDK",
+    "TECH"
   ],
   "failures": [
     {
       "ticker": "AES",
-      "error": "Yahoo returned no rows"
+      "error": "No overlap: a new symbol needs an explicit seeded history"
     },
     {
       "ticker": "KVUE",
-      "error": "Yahoo returned no rows"
+      "error": "Missing completed close 2026-12-03"
+    },
+    {
+      "ticker": "SNDK",
+      "error": "Missing completed close 2026-12-03"
+    },
+    {
+      "ticker": "TECH",
+      "error": "Missing completed close 2026-12-03"
     }
   ],
   "status": "blocked"
