@@ -1,13 +1,13 @@
 {
-  "checked_at_utc": "2026-12-04T11:11:06.223094+00:00",
-  "expected_session": "2026-12-03",
+  "checked_at_utc": "2026-12-05T03:45:20.332389+00:00",
+  "expected_session": "2026-12-04",
   "requested": 567,
   "fresh_symbols": 563,
   "expected_symbols": 567,
   "missing": [
     "AES",
+    "BTC-USD",
     "KVUE",
-    "SNDK",
     "TECH"
   ],
   "failures": [
@@ -16,16 +16,16 @@
       "error": "No overlap: a new symbol needs an explicit seeded history"
     },
     {
-      "ticker": "KVUE",
-      "error": "Missing completed close 2026-12-03"
+      "ticker": "BTC-USD",
+      "error": "Missing completed close 2026-12-04"
     },
     {
-      "ticker": "SNDK",
-      "error": "Missing completed close 2026-12-03"
+      "ticker": "KVUE",
+      "error": "Missing completed close 2026-12-04"
     },
     {
       "ticker": "TECH",
-      "error": "Missing completed close 2026-12-03"
+      "error": "Missing completed close 2026-12-04"
     }
   ],
   "status": "blocked"
