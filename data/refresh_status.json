@@ -1,31 +1,26 @@
 {
-  "checked_at_utc": "2026-12-11T11:40:54.970340+00:00",
-  "expected_session": "2026-12-10",
+  "checked_at_utc": "2026-12-12T11:57:26.495680+00:00",
+  "expected_session": "2026-12-11",
   "requested": 567,
-  "fresh_symbols": 563,
+  "fresh_symbols": 564,
   "expected_symbols": 567,
   "missing": [
-    "ABBV",
     "AES",
     "KVUE",
     "TECH"
   ],
   "failures": [
     {
-      "ticker": "ABBV",
-      "error": "Yahoo returned no rows"
-    },
-    {
       "ticker": "AES",
-      "error": "Missing completed close 2026-12-10"
+      "error": "Missing completed close 2026-12-11"
     },
     {
       "ticker": "KVUE",
-      "error": "Missing completed close 2026-12-10"
+      "error": "Missing completed close 2026-12-11"
     },
     {
       "ticker": "TECH",
-      "error": "Missing completed close 2026-12-10"
+      "error": "Missing completed close 2026-12-11"
     }
   ],
   "status": "blocked"
