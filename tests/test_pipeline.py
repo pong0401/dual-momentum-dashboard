@@ -86,3 +86,62 @@ def test_published_comparisons_have_identical_dates_and_start_value():
             assert sum(row['weights'].values())+row['cash']==pytest.approx(1,abs=5e-6)
         assert variant['metrics']['ALL']['dual_gross']['total_return'] >= variant['metrics']['ALL']['dual_net']['total_return']
         assert variant['metrics']['ALL']['dual_net']['total_return'] >= variant['metrics']['ALL']['dual_2x_cost']['total_return']
+
+
+@pytest.mark.parametrize('removed,added,effective', [
+    ('KVUE', 'OKTA', '2026-11-04'),
+    ('AES', 'SN', '2026-12-02'),
+    ('TECH', 'RKT', '2026-12-04'),
+    ('ARE', 'LNG', '2026-12-21'),
+    ('MOS', 'ROIV', '2026-12-21'),
+])
+def test_reviewed_membership_transition_is_inclusive_and_new_stock_required(removed, added, effective):
+    after = pd.Timestamp(effective)
+    before = after - pd.Timedelta(days=1)
+    membership = pipeline.pit.build_pit_membership_mask(
+        pd.DatetimeIndex([before, after]), pipeline.pit.load_membership_intervals(),
+        [removed, added])
+    assert membership[removed].tolist() == [True, False]
+    assert membership[added].tolist() == [False, True]
+    frame = pd.DataFrame(columns=[removed])
+    assert added not in pipeline.expected_symbols(frame, before)
+    assert added in pipeline.expected_symbols(frame, after)
+    assert removed not in pipeline.expected_symbols(frame, after)
+    assert pipeline.missing_closes(frame, [added], after) == [added]
+
+
+def test_trading_halt_does_not_rewrite_official_membership():
+    halt = pd.Timestamp('2026-12-02')
+    membership = pipeline.pit.build_pit_membership_mask(
+        pd.DatetimeIndex([halt]), pipeline.pit.load_membership_intervals(), ['TECH', 'RKT'])
+    assert membership.loc[halt, 'TECH']
+    assert not membership.loc[halt, 'RKT']
+    assert 'TECH' not in pipeline.expected_symbols(pd.DataFrame(columns=['TECH']), halt)
+
+
+def test_seed_requires_real_pre_admission_sessions_and_current_close():
+    effective = pd.Timestamp('2026-11-04')
+    session = pd.Timestamp('2026-12-11')
+    prices = pd.Series(23.0, index=pipeline.mcal.get_calendar('NYSE').schedule(
+        effective-pd.Timedelta(days=460), session).index)
+    assert pipeline.validate_seed('OKTA', prices, effective, session).equals(prices)
+    with pytest.raises(ValueError, match='pre-admission'):
+        pipeline.validate_seed('OKTA', prices.iloc[-251:], effective, session)
+    with pytest.raises(ValueError, match='current close'):
+        pipeline.validate_seed('OKTA', prices.iloc[:-1], effective, session)
+    with pytest.raises(ValueError, match='invalid'):
+        pipeline.validate_seed('OKTA', pd.concat([prices, prices.tail(1)]), effective, session)
+
+
+def test_seed_does_not_rewrite_partitions_that_predate_new_price_history(tmp_path, monkeypatch):
+    monkeypatch.setattr(pipeline, 'ROOT', tmp_path)
+    (tmp_path/'data/prices').mkdir(parents=True)
+    dates = pd.to_datetime(['2025-01-31','2025-02-03'])
+    frame = pd.DataFrame({'SPY': [100.,101.]}, index=dates)
+    pipeline.save_prices(frame)
+    first = tmp_path/'data/prices/2025-01.parquet'
+    before = first.stat().st_mtime_ns
+    frame['NEW'] = [float('nan'), 20.]
+    pipeline.save_prices(frame)
+    assert before == first.stat().st_mtime_ns
+    assert pipeline.read_prices().loc[dates[-1], 'NEW'] == 20.
