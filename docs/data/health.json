@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-12-16T02:57:56.071891+00:00",
+  "checked_at_utc": "2026-12-16T09:56:15.128986+00:00",
   "expected_session": "2026-12-15",
-  "requested": 567,
-  "fresh_symbols": 1,
+  "requested": 566,
+  "fresh_symbols": 3,
   "expected_symbols": 567,
   "missing": [
     "A",
@@ -76,7 +76,6 @@
     "BRK-B",
     "BRO",
     "BSX",
-    "BTC-USD",
     "BX",
     "BXP",
     "C",
@@ -269,7 +268,6 @@
     "HSIC",
     "HST",
     "HSY",
-    "HUBB",
     "HUM",
     "HWM",
     "IBKR",
@@ -574,7 +572,15 @@
   ],
   "failures": [
     {
+      "ticker": "AAPL",
+      "error": "Yahoo returned no rows"
+    },
+    {
       "ticker": "ABNB",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "ABT",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -586,19 +592,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "AAPL",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "ACGL",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ADBE",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "ABT",
+      "ticker": "ADI",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -606,11 +604,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ADSK",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "ADI",
+      "ticker": "ADBE",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -622,15 +616,23 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "ADSK",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "AEE",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "AEP",
+      "ticker": "AIZ",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "AFL",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "AEP",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -642,19 +644,19 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ALB",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "AIZ",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "AJG",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "ALGN",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "ALB",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "ALL",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -666,15 +668,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ALL",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "AMD",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "AMGN",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -686,6 +680,14 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "AMT",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "AMGN",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "AMP",
       "error": "Missing completed close 2026-12-15"
     },
@@ -694,7 +696,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "AON",
+      "ticker": "AOS",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -702,15 +704,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "AMT",
+      "ticker": "AON",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "APH",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "AOS",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -722,10 +720,6 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "APP",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "APO",
       "error": "Missing completed close 2026-12-15"
     },
@@ -734,11 +728,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ARE",
+      "ticker": "APP",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "ARES",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "ARE",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -754,7 +752,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "AWK",
+      "ticker": "AVY",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -762,15 +760,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "AVY",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "AXP",
+      "ticker": "AWK",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "AZO",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "AXP",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -782,11 +780,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "BAX",
+      "ticker": "BALL",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "BALL",
+      "ticker": "BAX",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -802,19 +800,19 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "BEN",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "BF-B",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "BIIB",
+      "ticker": "BEN",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "BG",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "BIIB",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -834,15 +832,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "BRK-B",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "BMY",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "BR",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -850,7 +840,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "BSX",
+      "ticker": "BRK-B",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "BR",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -858,7 +852,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "BTC-USD",
+      "ticker": "BSX",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -890,11 +884,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "CB",
+      "ticker": "CAT",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "CAT",
+      "ticker": "CB",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -902,11 +896,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "CCI",
+      "ticker": "CDNS",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "CDNS",
+      "ticker": "CCI",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -918,10 +912,6 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "CEG",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "CF",
       "error": "Missing completed close 2026-12-15"
     },
@@ -930,7 +920,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "CEG",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "CHD",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "CIEN",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -942,19 +940,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "CIEN",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "CI",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "CINF",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "CL",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -966,15 +956,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "CL",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "CMG",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "CME",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "CNC",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -986,15 +976,19 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "CNC",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "CNP",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "COF",
+      "ticker": "COHR",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "COHR",
+      "ticker": "COF",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1014,19 +1008,19 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "COST",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "CPAY",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "CPRT",
+      "ticker": "COST",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "CPT",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "CPRT",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1038,11 +1032,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "CRM",
+      "ticker": "CRWD",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "CRWD",
+      "ticker": "CRM",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1054,19 +1048,19 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "CSX",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "CTAS",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "CVNA",
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "CSX",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "CTSH",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "CTAS",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1110,11 +1104,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "DG",
+      "ticker": "DGX",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "DGX",
+      "ticker": "DG",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1126,15 +1120,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "DLR",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "DIS",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "DLTR",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "DLR",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1146,7 +1140,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "DOV",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "DPZ",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "DRI",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1154,11 +1156,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "DUK",
+      "ticker": "DVA",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "DVA",
+      "ticker": "DUK",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1166,11 +1168,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "DOV",
+      "ticker": "DXCM",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "DXCM",
+      "ticker": "DXJ",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1182,15 +1184,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "DRI",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "DXJ",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "EDEN",
+      "ticker": "ECHO",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1198,11 +1192,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "EFX",
+      "ticker": "ECL",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ECHO",
+      "ticker": "EDEN",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "EFX",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1214,11 +1212,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ECL",
+      "ticker": "EIRL",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "EIRL",
+      "ticker": "EIS",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "ELV",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1230,7 +1232,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ELV",
+      "ticker": "ENZL",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "EOG",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1238,35 +1244,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "EIS",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "ENZL",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "EMR",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "EPU",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "EPI",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "EQIX",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "ERIE",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "EQT",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1274,11 +1252,35 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "EPI",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "EPU",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "EQIX",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "EQT",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "ESS",
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "ERIE",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "ES",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "ETN",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1294,15 +1296,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "EOG",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "ETN",
+      "ticker": "EWC",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "EWD",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "EWA",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1318,15 +1320,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "EWA",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "EWM",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "EWC",
+      "ticker": "EWL",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1338,15 +1336,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "EWQ",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "EWS",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "EWU",
+      "ticker": "EWQ",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1358,7 +1352,19 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "EWU",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "EWW",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "EWZ",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "EXC",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1370,35 +1376,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "EWZ",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "EXPE",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "EWL",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "EXC",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "FANG",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "F",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "FCX",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "FAST",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1410,6 +1388,26 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "F",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "FANG",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "FAST",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "FCX",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "FDS",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "FDX",
       "error": "Missing completed close 2026-12-15"
     },
@@ -1418,43 +1416,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "FFIV",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "FERG",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "FICO",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "FIS",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "FDS",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "FISV",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "FITB",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "FIX",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "FLEX",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "FOXA",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1462,15 +1424,23 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "FSLR",
+      "ticker": "FFIV",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "FTNT",
+      "ticker": "FICO",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "FTV",
+      "ticker": "FISV",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "FIS",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "FLEX",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1478,11 +1448,23 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "GDDY",
+      "ticker": "FIX",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "GD",
+      "ticker": "FITB",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "FTNT",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "FOXA",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "FSLR",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1490,39 +1472,19 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "FTV",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "GDDY",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "GE",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "GEV",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "GEN",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "GIS",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "GL",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "GM",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "GNRC",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "GILD",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "GLW",
+      "ticker": "GD",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1530,7 +1492,43 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "GEN",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "GILD",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "GEV",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "GM",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "GIS",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "GLW",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "GL",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "GOOGL",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "GOOG",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "GNRC",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1538,7 +1536,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "GOOGL",
+      "ticker": "GS",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "GRMN",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1550,11 +1552,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "GRMN",
+      "ticker": "HAS",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "GS",
+      "ticker": "HBAN",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1563,14 +1565,6 @@
     },
     {
       "ticker": "HAL",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "HAS",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "HBAN",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1586,10 +1580,6 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "HLT",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "HII",
       "error": "Missing completed close 2026-12-15"
     },
@@ -1598,11 +1588,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "HOOD",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "HPE",
+      "ticker": "HLT",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1610,11 +1596,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "HOOD",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "HPQ",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "HRL",
+      "ticker": "HPE",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1622,7 +1612,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "HST",
+      "ticker": "HRL",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1630,7 +1620,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "HUBB",
+      "ticker": "HST",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "HUM",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1646,7 +1640,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "HUM",
+      "ticker": "ICE",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1666,15 +1660,19 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "INDA",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "INCY",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ICE",
+      "ticker": "ILMN",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "INTC",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "INDA",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1686,11 +1684,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "INTC",
+      "ticker": "IQV",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ILMN",
+      "ticker": "IRM",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1702,11 +1700,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ISRG",
+      "ticker": "IT",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "IT",
+      "ticker": "ISRG",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1714,19 +1712,23 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "IRM",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "IQV",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "IVZ",
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "IWF",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "J",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "JBL",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "JBHT",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1738,19 +1740,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "IWF",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "JBHT",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "JPM",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "JNJ",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "KEY",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1762,15 +1760,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "KEY",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "KHC",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "KIM",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1778,11 +1768,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "KLAC",
+      "ticker": "KIM",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "J",
+      "ticker": "KLAC",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1794,23 +1784,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "KO",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "L",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "KR",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "LEN",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "KSA",
+      "ticker": "KO",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1818,7 +1796,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "LII",
+      "ticker": "KSA",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "L",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1826,11 +1808,27 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "LHX",
+      "ticker": "LEN",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "LH",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "LHX",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "LII",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "LIN",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "LITE",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1850,23 +1848,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "LULU",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "LITE",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "LRCX",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "LVS",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "LYB",
+      "ticker": "LULU",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1874,7 +1860,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "LIN",
+      "ticker": "LYB",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "LVS",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1882,19 +1872,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "MAR",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "MCD",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "MCHI",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "MA",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "MAR",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1906,7 +1888,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "MCO",
+      "ticker": "MCHI",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1918,7 +1900,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "META",
+      "ticker": "MCD",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1926,7 +1908,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "MKC",
+      "ticker": "MET",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "MCO",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1942,7 +1928,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "MET",
+      "ticker": "MKC",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "META",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1958,11 +1948,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "MPC",
+      "ticker": "MOS",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "MOS",
+      "ticker": "MPC",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1975,6 +1965,14 @@
     },
     {
       "ticker": "MRK",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "MRSH",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "MRVL",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -1998,22 +1996,6 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "MRSH",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "MTUM",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "MU",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "MRVL",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "MTB",
       "error": "Missing completed close 2026-12-15"
     },
@@ -2026,23 +2008,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "MTUM",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "MU",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "NDSN",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "NFLX",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "NKE",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "NEM",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "NORW",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2050,19 +2024,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "NOW",
+      "ticker": "NEM",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "NSC",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "NTAP",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "NOC",
+      "ticker": "NFLX",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2070,11 +2036,19 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "NUE",
+      "ticker": "NORW",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "NTRS",
+      "ticker": "NKE",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "NOC",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "NOW",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2082,7 +2056,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "NWS",
+      "ticker": "NTAP",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "NTRS",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "NSC",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2090,15 +2072,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "O",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "ODFL",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "NWSA",
+      "ticker": "NWS",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2106,11 +2080,31 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "OKE",
+      "ticker": "NUE",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "NWSA",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "O",
       "error": "Missing completed close 2026-12-15"
     },
     {
       "ticker": "NXPI",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "ODFL",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "OKTA",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "OKE",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2126,11 +2120,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "OKTA",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "OXY",
+      "ticker": "ORLY",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2142,6 +2132,10 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "OXY",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "PANW",
       "error": "Missing completed close 2026-12-15"
     },
@@ -2150,23 +2144,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ORLY",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "PCAR",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "PFE",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "PCG",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "PFG",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2178,7 +2160,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "PGR",
+      "ticker": "PFG",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "PFE",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2186,7 +2172,19 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "PGR",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "PHM",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "PH",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "PKG",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2194,7 +2192,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "PH",
+      "ticker": "PLD",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2206,19 +2204,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "PNR",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "PKG",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "PODD",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "PLD",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2226,7 +2212,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "PPL",
+      "ticker": "PNR",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2238,6 +2224,14 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "PPG",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "PPL",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "PSX",
       "error": "Missing completed close 2026-12-15"
     },
@@ -2246,31 +2240,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "PPG",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "Q",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "QAT",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "QCOM",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "PYPL",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "QQQ",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "RCL",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2278,7 +2248,27 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "Q",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "QCOM",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "QAT",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "QQQ",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "RDDT",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "RCL",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2286,19 +2276,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "RKT",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "REGN",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "RJF",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "RF",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2306,7 +2284,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "RMD",
+      "ticker": "RJF",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "RKT",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "RF",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2314,11 +2300,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "RMD",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "ROL",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ROST",
+      "ticker": "ROK",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2327,6 +2317,10 @@
     },
     {
       "ticker": "RVTY",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "ROST",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2342,11 +2336,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "SCHW",
+      "ticker": "SCHG",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ROK",
+      "ticker": "SCHW",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2358,7 +2352,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "SLB",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "SKYD",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "SN",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2366,11 +2368,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "SLB",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "SCHG",
+      "ticker": "SNDK",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2390,11 +2388,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "SNDK",
+      "ticker": "SPG",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "SN",
+      "ticker": "SPGI",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "SPY",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2402,11 +2404,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "SPG",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "SPGI",
+      "ticker": "SPYG",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2418,7 +2416,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "SPY",
+      "ticker": "STT",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2426,7 +2424,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "STZ",
+      "ticker": "SW",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2434,31 +2432,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "STT",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "SPYG",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "SW",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "SWKS",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "SYY",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "SYK",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "T",
+      "ticker": "STZ",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2466,7 +2440,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "TDG",
+      "ticker": "SWKS",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2474,23 +2448,23 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "SYK",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "SYY",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "TDY",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "TER",
+      "ticker": "TDG",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "TFC",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "TJX",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "TKO",
+      "ticker": "T",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2502,19 +2476,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "TMUS",
+      "ticker": "TFC",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "TMO",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "TRGP",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "TPL",
+      "ticker": "TER",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2522,7 +2488,35 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "TKO",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "TMO",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "TJX",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "TMUS",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "TPR",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "TPL",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "TRGP",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "TRMB",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2534,15 +2528,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "TSCO",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "TSLA",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "TSN",
+      "ticker": "TSCO",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2550,7 +2540,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "TTWO",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "TT",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "TSN",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2558,11 +2556,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "TXN",
+      "ticker": "TYL",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "TRMB",
+      "ticker": "TXN",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2570,15 +2568,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "TYL",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "UAE",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "TTWO",
+      "ticker": "UAL",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2590,15 +2584,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "UNH",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "UHS",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "UAL",
+      "ticker": "ULTA",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "UNH",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2610,10 +2604,6 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ULTA",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "URI",
       "error": "Missing completed close 2026-12-15"
     },
@@ -2622,7 +2612,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "VICI",
+      "ticker": "V",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "VGT",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2630,15 +2624,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "VICI",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "VLTO",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "V",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "VMRK",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2646,7 +2636,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "VGT",
+      "ticker": "VLO",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "VMRK",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "VNM",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2658,23 +2656,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "VRT",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "VLO",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "VRTX",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "VTR",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "VNM",
+      "ticker": "VRT",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2682,7 +2668,19 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "VTR",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "VUG",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "VTRS",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "VYLR",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2694,11 +2692,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "VTRS",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "WDC",
+      "ticker": "WDAY",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2706,11 +2700,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "WEC",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "VYLR",
+      "ticker": "WDC",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2718,15 +2708,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "WFC",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "WMT",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "WM",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "WEC",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "WFC",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2738,7 +2728,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "WST",
+      "ticker": "WMT",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2746,7 +2736,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "WY",
+      "ticker": "WTW",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "WST",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2754,7 +2748,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "WDAY",
+      "ticker": "WY",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2762,7 +2756,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "WTW",
+      "ticker": "XLB",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2774,27 +2768,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "XLF",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "XLK",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "XLRE",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
       "ticker": "XLP",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "XLU",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "XLB",
+      "ticker": "XLF",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2802,7 +2780,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "XLK",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "XLY",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "XLRE",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2810,7 +2796,7 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "XOM",
+      "ticker": "XLU",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2818,15 +2804,15 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
+      "ticker": "XOM",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
       "ticker": "XYZ",
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "ZBH",
-      "error": "Missing completed close 2026-12-15"
-    },
-    {
-      "ticker": "ZBRA",
+      "ticker": "YUM",
       "error": "Missing completed close 2026-12-15"
     },
     {
@@ -2834,7 +2820,11 @@
       "error": "Missing completed close 2026-12-15"
     },
     {
-      "ticker": "YUM",
+      "ticker": "ZBRA",
+      "error": "Missing completed close 2026-12-15"
+    },
+    {
+      "ticker": "ZBH",
       "error": "Missing completed close 2026-12-15"
     }
   ],
