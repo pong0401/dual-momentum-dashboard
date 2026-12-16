@@ -47,8 +47,14 @@ def save_prices(frame):
     """Only rewrite changed month partitions; older years never download again."""
     for month, part in frame.groupby(frame.index.to_period('M')):
         path = ROOT / 'data/prices' / f'{month}.parquet'
-        if path.exists() and pd.read_parquet(path).equals(part):
-            continue
+        if path.exists():
+            previous = pd.read_parquet(path)
+            # Adding a stock must not rewrite pre-IPO partitions solely for an all-NaN column.
+            empty_new = [t for t in part.columns.difference(previous.columns)
+                         if part[t].isna().all()]
+            part = part.drop(columns=empty_new)
+            if previous.equals(part):
+                continue
         temp = path.with_suffix('.tmp')
         part.to_parquet(temp)
         os.replace(temp, path)
@@ -76,11 +82,39 @@ def calculation_asof(last_session, now=None):
     return pd.Timestamp(now.date())
 
 
+def membership_updates():
+    return json.loads((ROOT / 'config/membership_updates.json').read_text())
+
+
 def expected_symbols(frame, session):
+    session = pd.Timestamp(session)
     intervals = pit.load_membership_intervals()
     active = intervals[(intervals.start_date <= session) &
                        (intervals.end_date.isna() | (intervals.end_date >= session))]
-    return sorted((set(active.ticker) | set(ALL_TICKERS)) & set(frame.columns))
+    members = set(active.ticker)
+    updates = membership_updates()
+    # Preserve inherited limited price coverage, but never quietly drop a reviewed addition.
+    required = members & {row['added'] for row in updates}
+    nontrading = {row['removed'] for row in updates if row['not_tradable_from']
+                  and pd.Timestamp(row['not_tradable_from']) <= session}
+    return sorted((((members | set(ALL_TICKERS)) & set(frame.columns)) | required) - nontrading)
+
+
+def missing_closes(frame, symbols, session):
+    return [t for t in symbols if t not in frame or pd.isna(frame[t].get(session, np.nan))]
+
+
+def validate_seed(ticker, series, effective, session):
+    """Validate real adjusted closes; do not invent observations for missing sessions."""
+    if (series.index.has_duplicates or not series.index.is_monotonic_increasing
+            or not np.isfinite(series).all() or (series <= 0).any()
+            or session not in series.index or (series.index > session).any()):
+        raise ValueError(f'{ticker}: invalid initial adjusted history or missing current close')
+    history = mcal.get_calendar('NYSE').schedule(effective-pd.Timedelta(days=460),
+                                                 effective-pd.Timedelta(days=1)).index[-252:]
+    if len(history) != 252 or not history.isin(series.index).all():
+        raise ValueError(f'{ticker}: initial history missing required pre-admission closes')
+    return series
 
 
 def merge_adjusted(old, fresh):
@@ -110,16 +144,22 @@ def refresh():
     checkpoint = ROOT / '.refresh' / str(session.date())
     checkpoint.mkdir(parents=True, exist_ok=True)
     failures = []
-    todo = [t for t in symbols if pd.isna(prices[t].get(session, np.nan))]
+    todo = missing_closes(prices, symbols, session)
+    admissions = {row['added']: pd.Timestamp(row['effective']) for row in membership_updates()}
+    empty = {t for t in todo if t not in prices or prices[t].last_valid_index() is None}
     print(f'{session.date()}: {len(todo)} symbols need incremental refresh / {len(symbols)}', flush=True)
 
     def fetch(t):
         path = checkpoint / f'{t.replace("=", "_")}.parquet'
         if path.exists():
             return t, pd.read_parquet(path)['close']
-        last = prices[t].last_valid_index()
-        # Resume from the actual watermark even after a long outage.
-        start = last - pd.Timedelta(days=SETTINGS['overlap_days'])
+        if t in empty:
+            if t not in admissions:
+                raise ValueError('No price history and no reviewed seed')
+            start = admissions[t] - pd.Timedelta(days=460)
+        else:
+            # Resume from the actual watermark even after a long outage.
+            start = prices[t].last_valid_index() - pd.Timedelta(days=SETTINGS['overlap_days'])
         raw = yf.download(t, start=str(start.date()),
                           end=str((session + pd.Timedelta(days=1)).date()),
                           auto_adjust=True, interval='1d', threads=False,
@@ -139,7 +179,8 @@ def refresh():
             t = futures[future]
             try:
                 t, fresh = future.result()
-                merged = merge_adjusted(prices[t], fresh)
+                merged = (validate_seed(t, fresh, admissions[t], session) if t in empty
+                          else merge_adjusted(prices[t], fresh))
                 # Only validated units become reusable success checkpoints.
                 path = checkpoint / f'{t.replace("=", "_")}.parquet'
                 temp = path.with_suffix('.tmp')
@@ -153,7 +194,7 @@ def refresh():
                 save_prices(prices.sort_index())
                 print(f'{n}/{len(todo)} saved; failures={len(failures)}', flush=True)
     save_prices(prices.sort_index())
-    missing = [t for t in symbols if pd.isna(prices[t].get(session, np.nan))]
+    missing = missing_closes(prices, symbols, session)
     status = {'checked_at_utc': datetime.now(timezone.utc).isoformat(),
               'expected_session': str(session.date()), 'requested': len(todo),
               'fresh_symbols': len(symbols)-len(missing), 'expected_symbols': len(symbols),
@@ -184,7 +225,7 @@ def build():
     session = last_completed_session()
     prices = prices.loc[:session]
     symbols = expected_symbols(prices, session)
-    missing = [t for t in symbols if pd.isna(prices[t].get(session, np.nan))]
+    missing = missing_closes(prices, symbols, session)
     if missing:
         atomic_json(ROOT/'docs/data/health.json', {'status':'blocked', 'missing': missing,
                     'expected_session':str(session.date()), 'checked_at_utc':datetime.now(timezone.utc).isoformat()})

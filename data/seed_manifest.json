@@ -1,7 +1,7 @@
 {
   "source_repository": "port_opt/ETF",
   "seed_asof": "2026-10-30",
-  "membership_asof": "2026-10-31",
+  "membership_asof": "2026-12-11",
   "files": {
     "src/country_etf_tactical/alignment.py": "ca0b66aa03d53f6ea65da4ae0a054b94b1935c793db0274abe1249d424e32455",
     "src/country_etf_tactical/backtest.py": "3a5dc3cc069a051ac2320500e0f3c0f74ce619771e8bbd8f94a263166507146d",
@@ -18,7 +18,7 @@
     "src/country_etf_tactical/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "scripts/run_country_etf_tactical_pit_megacap_momentum_backtest.py": "e9f853dfaddd0381b3f74a4e253fe80214df19341cd8f07f83d596a3e929bbf0",
     "scripts/run_country_etf_tactical_sector_growth_momentum_backtest.py": "5d74b2cf3be822be25471c327438a8f1a9e8234c57aa1a6ac22f6cb6026438e4",
-    "data/cache/pit_sp500_membership_intervals.csv": "6a7f8799e1d345cd405a876597b00ec5144b4877092193090421490c3376aa15",
+    "data/cache/pit_sp500_membership_intervals.csv": "54274c0405745bd0a289301d6e856a068352557d71e6c96a7007ef392462b735",
     "config/country_etf_tactical_dual_momentum_config.json": "2a64fe02a68fbc3ff8cec988439028159930f6eb3765fd2c628a68ebbdc6a571"
   },
   "seed_sha256": "20d329964532124eeadab553522f87d33f5d58e781d4e4d4f1e7d193b530e44a",

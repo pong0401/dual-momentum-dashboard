@@ -42,3 +42,16 @@ The inherited engine uses constant model weights within each session; its transa
 ## Provenance and reproducibility
 
 `docs/data/dashboard.json`, `monthly_holdings.json`, `latest_manifest.json`, `health.json`, and daily return CSVs are generated, never manually edited. The repository and web page expose only strategy research data. Bootstrap provenance is local filenames/hashes; no cloud credentials or private broker state is copied. See [PLAN.md](PLAN.md) and [research/VALIDATION.md](research/VALIDATION.md).
+
+### November–December 2026 maintenance
+
+The reviewed dated changes and source notices are recorded in
+`config/membership_updates.json`. Interval ends are inclusive; a known acquisition
+halt may precede the formal index deletion and is excluded from the current-price
+gate without changing index history. Announced December 21 entries do not become
+eligible early. The first refresh for a reviewed addition fetches bounded adjusted
+history from Yahoo, checks its latest completed close and 252 pre-admission NYSE
+sessions, and then uses normal incremental ingestion. Missing reviewed additions
+block the build even if there is no stored price column. An unavailable current
+close is never filled. This does not change merger payout accounting, the frozen
+strategy, or its research-only status.
