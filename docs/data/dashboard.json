@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-10-31T08:30:17.267440+00:00",
-  "data_asof": "2026-10-30",
+  "generated_at_utc": "2026-12-26T02:26:53.494450+00:00",
+  "data_asof": "2026-12-24",
   "manifest": {
     "strategy_id": "dual_momentum_capped_sl",
     "config_hash": "77ac4f3a027f71979de35778e3bafc8089a678d3cdda7ecb47bca0c7f3fd79fc",
-    "run_id": "dashboard_20261031T083017Z",
-    "data_asof": "2026-10-30",
-    "signal_asof": "2026-10-30",
+    "run_id": "dashboard_20261226T022653Z",
+    "data_asof": "2026-12-24",
+    "signal_asof": "2026-12-24",
     "execution_asof": null,
-    "source_hash": "9e31619ca1d47f7050a364c10f4c658d3f30b7ee3ced2ab8a03d30fce8683f4e",
-    "generated_at_utc": "2026-10-31T08:30:17Z",
+    "source_hash": "562901bbd3bdef28d5b9729fb8cf5340747dd9cafbae780349624e3abdca3d90",
+    "generated_at_utc": "2026-12-26T02:26:53Z",
     "research_slug": "country_etf_tactical_dual_momentum_stock_top2_25w_sl25_cap0p75_etf_top5_30_country1",
     "display_name": "Dual Momentum (Capped, Stop-Loss)",
     "has_daily_overlay": true,
-    "month_end_decision_date": "2026-10-30",
+    "month_end_decision_date": "2026-11-30",
     "execution_asof_note": "null until the next trading session actually occurs in the price feed; this producer does not guess a calendar date for a session that has not happened yet",
     "gold_research_ticker": "GC=F",
     "gold_execution_mapping_note": "GC=F is the upstream research signal only. Any GC=F -> tradable-instrument mapping (e.g. GLD) is the downstream execution owner's responsibility and is not applied here.",
@@ -25,9 +25,9 @@
       "manifest": "manifest.json",
       "weights": "weights.json"
     },
-    "calculation_asof": "2026-11-01",
+    "calculation_asof": "2026-12-26",
     "live_authority": false,
-    "membership_asof": "2026-10-31"
+    "membership_asof": "2026-12-11"
   },
   "cost_bps_per_side": 10.7,
   "currency": "USD",
@@ -34245,187 +34245,453 @@
         },
         {
           "date": "2026-10-29",
-          "dual_net": 14.96917709,
-          "dual_gross": 17.53660839,
+          "dual_net": 14.96917716,
+          "dual_gross": 17.53660848,
           "spy": 7.20762547,
-          "dual_2x_cost": 12.7765935
+          "dual_2x_cost": 12.77659356
         },
         {
           "date": "2026-10-30",
-          "dual_net": 14.69462659,
-          "dual_gross": 17.21684491,
+          "dual_net": 14.6946267,
+          "dual_gross": 17.21684504,
           "spy": 7.07984118,
-          "dual_2x_cost": 12.5408902
+          "dual_2x_cost": 12.54089029
+        },
+        {
+          "date": "2026-11-02",
+          "dual_net": 14.56779168,
+          "dual_gross": 17.07720516,
+          "spy": 7.04592784,
+          "dual_2x_cost": 12.42611454
+        },
+        {
+          "date": "2026-11-03",
+          "dual_net": 14.72054062,
+          "dual_gross": 17.25626628,
+          "spy": 7.06700661,
+          "dual_2x_cost": 12.55640717
+        },
+        {
+          "date": "2026-11-04",
+          "dual_net": 15.03411542,
+          "dual_gross": 17.62385673,
+          "spy": 7.18373632,
+          "dual_2x_cost": 12.82388191
+        },
+        {
+          "date": "2026-11-05",
+          "dual_net": 14.6208234,
+          "dual_gross": 17.139372,
+          "spy": 6.86699279,
+          "dual_2x_cost": 12.47134983
+        },
+        {
+          "date": "2026-11-06",
+          "dual_net": 14.86440228,
+          "dual_gross": 17.4249092,
+          "spy": 6.88844608,
+          "dual_2x_cost": 12.67911907
+        },
+        {
+          "date": "2026-11-09",
+          "dual_net": 15.18402807,
+          "dual_gross": 17.79959298,
+          "spy": 7.05145541,
+          "dual_2x_cost": 12.95175523
+        },
+        {
+          "date": "2026-11-10",
+          "dual_net": 14.90007876,
+          "dual_gross": 17.46673123,
+          "spy": 7.02550493,
+          "dual_2x_cost": 12.7095506
+        },
+        {
+          "date": "2026-11-11",
+          "dual_net": 14.93778192,
+          "dual_gross": 17.51092905,
+          "spy": 7.11815794,
+          "dual_2x_cost": 12.74171085
+        },
+        {
+          "date": "2026-11-12",
+          "dual_net": 14.67628842,
+          "dual_gross": 17.2043913,
+          "spy": 7.09295709,
+          "dual_2x_cost": 12.51866069
+        },
+        {
+          "date": "2026-11-13",
+          "dual_net": 14.53343905,
+          "dual_gross": 17.03693503,
+          "spy": 7.06719415,
+          "dual_2x_cost": 12.39681225
+        },
+        {
+          "date": "2026-11-16",
+          "dual_net": 14.33077556,
+          "dual_gross": 16.79936121,
+          "spy": 6.93210286,
+          "dual_2x_cost": 12.22394324
+        },
+        {
+          "date": "2026-11-17",
+          "dual_net": 14.20423978,
+          "dual_gross": 16.65102866,
+          "spy": 6.86174654,
+          "dual_2x_cost": 12.11601006
+        },
+        {
+          "date": "2026-11-18",
+          "dual_net": 14.03218347,
+          "dual_gross": 16.44933434,
+          "spy": 6.84076155,
+          "dual_2x_cost": 11.96924853
+        },
+        {
+          "date": "2026-11-19",
+          "dual_net": 13.95871595,
+          "dual_gross": 16.36321148,
+          "spy": 6.70651309,
+          "dual_2x_cost": 11.9065818
+        },
+        {
+          "date": "2026-11-20",
+          "dual_net": 13.56828119,
+          "dual_gross": 15.90552135,
+          "spy": 6.46237419,
+          "dual_2x_cost": 11.57354663
+        },
+        {
+          "date": "2026-11-23",
+          "dual_net": 14.17517283,
+          "dual_gross": 16.61695472,
+          "spy": 6.76665767,
+          "dual_2x_cost": 12.09121638
+        },
+        {
+          "date": "2026-11-24",
+          "dual_net": 14.20396256,
+          "dual_gross": 16.65070369,
+          "spy": 6.73377528,
+          "dual_2x_cost": 12.11577359
+        },
+        {
+          "date": "2026-11-25",
+          "dual_net": 14.08580003,
+          "dual_gross": 16.51218676,
+          "spy": 6.71428897,
+          "dual_2x_cost": 12.01498267
+        },
+        {
+          "date": "2026-11-27",
+          "dual_net": 14.3208,
+          "dual_gross": 16.78766727,
+          "spy": 6.82314903,
+          "dual_2x_cost": 12.21543423
+        },
+        {
+          "date": "2026-11-30",
+          "dual_net": 14.55312105,
+          "dual_gross": 17.0600074,
+          "spy": 6.86624316,
+          "dual_2x_cost": 12.41360071
+        },
+        {
+          "date": "2026-12-01",
+          "dual_net": 14.48753137,
+          "dual_gross": 16.99042108,
+          "spy": 6.92367113,
+          "dual_2x_cost": 12.35234064
+        },
+        {
+          "date": "2026-12-02",
+          "dual_net": 14.72707654,
+          "dual_gross": 17.27135046,
+          "spy": 6.92189112,
+          "dual_2x_cost": 12.55658134
+        },
+        {
+          "date": "2026-12-03",
+          "dual_net": 14.71091465,
+          "dual_gross": 17.25239642,
+          "spy": 6.92488908,
+          "dual_2x_cost": 12.54280141
+        },
+        {
+          "date": "2026-12-04",
+          "dual_net": 14.76648906,
+          "dual_gross": 17.31757196,
+          "spy": 6.82090074,
+          "dual_2x_cost": 12.5901852
+        },
+        {
+          "date": "2026-12-07",
+          "dual_net": 14.73204775,
+          "dual_gross": 17.27718051,
+          "spy": 6.75588415,
+          "dual_2x_cost": 12.56081989
+        },
+        {
+          "date": "2026-12-08",
+          "dual_net": 14.72447697,
+          "dual_gross": 17.26830179,
+          "spy": 6.78605019,
+          "dual_2x_cost": 12.5543649
+        },
+        {
+          "date": "2026-12-09",
+          "dual_net": 14.67037701,
+          "dual_gross": 17.20485544,
+          "spy": 6.78970384,
+          "dual_2x_cost": 12.50823827
+        },
+        {
+          "date": "2026-12-10",
+          "dual_net": 14.39960775,
+          "dual_gross": 16.88730763,
+          "spy": 6.59062639,
+          "dual_2x_cost": 12.27737532
+        },
+        {
+          "date": "2026-12-11",
+          "dual_net": 14.36884519,
+          "dual_gross": 16.85267604,
+          "spy": 6.60739569,
+          "dual_2x_cost": 12.25009564
+        },
+        {
+          "date": "2026-12-14",
+          "dual_net": 14.22854041,
+          "dual_gross": 16.68811786,
+          "spy": 6.53376097,
+          "dual_2x_cost": 12.13047942
+        },
+        {
+          "date": "2026-12-15",
+          "dual_net": 14.15122117,
+          "dual_gross": 16.59743304,
+          "spy": 6.4507572,
+          "dual_2x_cost": 12.06456124
+        },
+        {
+          "date": "2026-12-16",
+          "dual_net": 14.20082713,
+          "dual_gross": 16.65561399,
+          "spy": 6.52176971,
+          "dual_2x_cost": 12.10685258
+        },
+        {
+          "date": "2026-12-17",
+          "dual_net": 14.53073096,
+          "dual_gross": 17.04254574,
+          "spy": 6.73714777,
+          "dual_2x_cost": 12.38811064
+        },
+        {
+          "date": "2026-12-18",
+          "dual_net": 14.53276259,
+          "dual_gross": 17.0463874,
+          "spy": 6.83665351,
+          "dual_2x_cost": 12.38878227
+        },
+        {
+          "date": "2026-12-21",
+          "dual_net": 14.57964771,
+          "dual_gross": 17.1013819,
+          "spy": 6.87509462,
+          "dual_2x_cost": 12.42875056
+        },
+        {
+          "date": "2026-12-22",
+          "dual_net": 14.58325433,
+          "dual_gross": 17.10561234,
+          "spy": 6.84896602,
+          "dual_2x_cost": 12.43182511
+        },
+        {
+          "date": "2026-12-23",
+          "dual_net": 14.6530979,
+          "dual_gross": 17.18753623,
+          "spy": 6.90291552,
+          "dual_2x_cost": 12.49136483
+        },
+        {
+          "date": "2026-12-24",
+          "dual_net": 14.70814485,
+          "dual_gross": 17.25210424,
+          "spy": 6.95733484,
+          "dual_2x_cost": 12.53829085
         }
       ],
       "metrics": {
         "ALL": {
           "dual_net": {
-            "total_return": 13.69462658774575,
-            "cagr": 0.14861017374911012,
-            "volatility": 0.13998264349283585,
-            "sharpe": 1.0601046628161943,
-            "max_drawdown": -0.17910106239933354,
-            "sessions": 4888
+            "total_return": 13.708144848414014,
+            "cagr": 0.14743714780141803,
+            "volatility": 0.1409272682365033,
+            "sharpe": 1.046677822942526,
+            "max_drawdown": -0.17910106239933365,
+            "sessions": 4926
           },
           "dual_gross": {
-            "total_return": 16.216844907879516,
-            "cagr": 0.15802883573136417,
-            "volatility": 0.14005471809090694,
-            "sharpe": 1.117971681204692,
-            "max_drawdown": -0.17252957554388249,
-            "sessions": 4888
+            "total_return": 16.25210424216223,
+            "cagr": 0.15683996894354246,
+            "volatility": 0.14099595943579038,
+            "sharpe": 1.1041492663268304,
+            "max_drawdown": -0.1725295755438826,
+            "sessions": 4926
           },
           "spy": {
-            "total_return": 6.079841184455075,
-            "cagr": 0.10617239502167619,
-            "volatility": 0.19655977701296154,
-            "sharpe": 0.6117948307795096,
+            "total_return": 5.9573348432810205,
+            "cagr": 0.10432513594567094,
+            "volatility": 0.1972256088846645,
+            "sharpe": 0.6019177540946179,
             "max_drawdown": -0.551894507169576,
-            "sessions": 4888
+            "sessions": 4926
           },
           "dual_2x_cost": {
-            "total_return": 11.540890195202225,
-            "cagr": 0.1392633598001134,
-            "volatility": 0.13993858536466613,
-            "sharpe": 1.0019773827930083,
+            "total_return": 11.538290851632206,
+            "cagr": 0.13810600950561414,
+            "volatility": 0.14088635186037052,
+            "sharpe": 0.9889553219040917,
             "max_drawdown": -0.1856230319157065,
-            "sessions": 4888
+            "sessions": 4926
           }
         },
         "10Y": {
           "dual_net": {
-            "total_return": 5.373998240251187,
-            "cagr": 0.20401854901526906,
-            "volatility": 0.14864220168143297,
-            "sharpe": 1.3238519981918204,
-            "max_drawdown": -0.17910106239933377,
-            "sessions": 2514
+            "total_return": 4.891246406287792,
+            "cagr": 0.19463507363954635,
+            "volatility": 0.14994615875020392,
+            "sharpe": 1.2614291429198348,
+            "max_drawdown": -0.17910106239933432,
+            "sessions": 2513
           },
           "dual_gross": {
-            "total_return": 5.954274331842644,
-            "cagr": 0.21458019893287394,
-            "volatility": 0.1487605004501556,
-            "sharpe": 1.3816683598420598,
-            "max_drawdown": -0.17252957554388393,
-            "sessions": 2514
+            "total_return": 5.428439596665804,
+            "cagr": 0.20513487848916823,
+            "volatility": 0.15006333020163906,
+            "sharpe": 1.3189136444626575,
+            "max_drawdown": -0.1725295755438817,
+            "sessions": 2513
           },
           "spy": {
-            "total_return": 3.163559477771007,
-            "cagr": 0.1537037942701922,
-            "volatility": 0.17962940456170254,
-            "sharpe": 0.8862148993997836,
-            "max_drawdown": -0.3371725386608829,
-            "sessions": 2514
+            "total_return": 2.8302021981737018,
+            "cagr": 0.14415437983253443,
+            "volatility": 0.18233703747938182,
+            "sharpe": 0.830137786643814,
+            "max_drawdown": -0.33717253866088315,
+            "sessions": 2513
           },
           "dual_2x_cost": {
-            "total_return": 4.841898634249608,
-            "cagr": 0.19354376984209032,
-            "volatility": 0.14855000916845673,
-            "sharpe": 1.2657210579080032,
-            "max_drawdown": -0.18562303191570562,
-            "sessions": 2514
+            "total_return": 4.398718969792434,
+            "cagr": 0.18422180318154324,
+            "volatility": 0.14985493827649218,
+            "sharpe": 1.203646255310831,
+            "max_drawdown": -0.18562303191570662,
+            "sessions": 2513
           }
         },
         "5Y": {
           "dual_net": {
-            "total_return": 1.5558223894865595,
-            "cagr": 0.20734353159349062,
-            "volatility": 0.15519193902196984,
-            "sharpe": 1.292154461466666,
-            "max_drawdown": -0.17910106239933465,
+            "total_return": 1.6108104941308534,
+            "cagr": 0.21251511695313852,
+            "volatility": 0.15761854240550305,
+            "sharpe": 1.3017812591473796,
+            "max_drawdown": -0.14582300185014896,
             "sessions": 1255
           },
           "dual_gross": {
-            "total_return": 1.6680640333107166,
-            "cagr": 0.21780807177912753,
-            "volatility": 0.15533244565521462,
-            "sharpe": 1.3467231440009813,
-            "max_drawdown": -0.17252957554388315,
+            "total_return": 1.7219272947013669,
+            "cagr": 0.2227053691185894,
+            "volatility": 0.1577403337373514,
+            "sharpe": 1.353992033708546,
+            "max_drawdown": -0.14035252190161496,
             "sessions": 1255
           },
           "spy": {
-            "total_return": 0.7593800110692,
-            "cagr": 0.12012744008127196,
-            "volatility": 0.1716299797022318,
-            "sharpe": 0.7466754380564121,
-            "max_drawdown": -0.24496390521094535,
+            "total_return": 0.6813310671924406,
+            "cagr": 0.10996798092756022,
+            "volatility": 0.17590673867009102,
+            "sharpe": 0.6809326318817698,
+            "max_drawdown": -0.24496390521094458,
             "sessions": 1255
           },
           "dual_2x_cost": {
-            "total_return": 1.4482511150739446,
-            "cagr": 0.1969638590568099,
-            "volatility": 0.15507690368164725,
-            "sharpe": 1.2372836228246005,
-            "max_drawdown": -0.18562303191570706,
+            "total_return": 1.5041785001571464,
+            "cagr": 0.2024048465257764,
+            "volatility": 0.15752126576497794,
+            "sharpe": 1.2492952806380535,
+            "max_drawdown": -0.15126100146153143,
             "sessions": 1255
           }
         },
         "3Y": {
           "dual_net": {
-            "total_return": 1.5151615938571963,
-            "cagr": 0.3616137370805954,
-            "volatility": 0.18088436921922305,
-            "sharpe": 1.7979116313147336,
-            "max_drawdown": -0.13511663242535688,
+            "total_return": 1.3127273450033936,
+            "cagr": 0.32390973848266724,
+            "volatility": 0.18775551601203197,
+            "sharpe": 1.5890742451577786,
+            "max_drawdown": -0.13511663242535632,
             "sessions": 753
           },
           "dual_gross": {
-            "total_return": 1.5861397920966382,
-            "cagr": 0.37435420697595845,
-            "volatility": 0.18105135486163929,
-            "sharpe": 1.8479207439559786,
-            "max_drawdown": -0.13396261732473824,
+            "total_return": 1.3761244483606396,
+            "cagr": 0.3359459566814038,
+            "volatility": 0.18788752012714421,
+            "sharpe": 1.6363095235826217,
+            "max_drawdown": -0.13396261732473846,
             "sessions": 753
           },
           "spy": {
-            "total_return": 0.8855484518031225,
-            "cagr": 0.23645510695086602,
-            "volatility": 0.1522346296565912,
-            "sharpe": 1.4703885921509672,
-            "max_drawdown": -0.18755229084676672,
+            "total_return": 0.6192257168411999,
+            "cagr": 0.17502496960875558,
+            "volatility": 0.161846137814053,
+            "sharpe": 1.0773078377605332,
+            "max_drawdown": -0.1875522908467665,
             "sessions": 753
           },
           "dual_2x_cost": {
-            "total_return": 1.4460950344777799,
-            "cagr": 0.34898465500586506,
-            "volatility": 0.1807432571216927,
-            "sharpe": 1.7475598998512913,
-            "max_drawdown": -0.1362699761804952,
+            "total_return": 1.2509912842801287,
+            "cagr": 0.31197602165611005,
+            "volatility": 0.18764611958303043,
+            "sharpe": 1.5415867477488217,
+            "max_drawdown": -0.13626997618049563,
             "sessions": 753
           }
         },
         "1Y": {
           "dual_net": {
-            "total_return": 0.3478024799318271,
-            "cagr": 0.3494061662524801,
-            "volatility": 0.22014240857928244,
-            "sharpe": 1.4720360538208563,
-            "max_drawdown": -0.10401755038345073,
+            "total_return": 0.237329346447259,
+            "cagr": 0.23837957615807115,
+            "volatility": 0.2294438326278137,
+            "sharpe": 1.0467273202119785,
+            "max_drawdown": -0.1200093562086163,
             "sessions": 251
           },
           "dual_gross": {
-            "total_return": 0.3627074483179582,
-            "cagr": 0.3643886511963679,
-            "volatility": 0.22042108321449289,
-            "sharpe": 1.5206013787481374,
-            "max_drawdown": -0.10328378617486811,
+            "total_return": 0.2502113541817179,
+            "cagr": 0.2513241518150564,
+            "volatility": 0.2296770062721524,
+            "sharpe": 1.0912057431110311,
+            "max_drawdown": -0.11926471232257796,
             "sessions": 251
           },
           "spy": {
-            "total_return": 0.123623774326302,
-            "cagr": 0.12414568209397214,
-            "volatility": 0.1278914466825574,
-            "sharpe": 0.9789127645033993,
-            "max_drawdown": -0.08884972983911388,
+            "total_return": 0.08410420118314921,
+            "cagr": 0.08445304525580766,
+            "volatility": 0.15853274906682413,
+            "sharpe": 0.5904762545030205,
+            "max_drawdown": -0.11618690008468091,
             "sessions": 251
           },
           "dual_2x_cost": {
-            "total_return": 0.3330518523820183,
-            "cagr": 0.3345794746925319,
-            "volatility": 0.2198915856870202,
-            "sharpe": 1.4231673339771995,
-            "max_drawdown": -0.10475102210084009,
+            "total_return": 0.22457244815245336,
+            "cagr": 0.2255612467049748,
+            "volatility": 0.22923638792074133,
+            "sharpe": 1.0020459225960854,
+            "max_drawdown": -0.12075364325642435,
             "sessions": 251
           }
         }
@@ -34564,10 +34830,10 @@
           "stock_picks": "BBBY,AAPL",
           "etf_picks": "QQQ,VGT,VUG,IWF,SPYG",
           "returns": {
-            "dual_net": -0.07260727527946464,
-            "dual_gross": -0.07227407483314718,
+            "dual_net": -0.07260727527946476,
+            "dual_gross": -0.0722740748331473,
             "spy": -0.03873280900170484,
-            "dual_2x_cost": -0.07294041588545619
+            "dual_2x_cost": -0.07294041588545641
           }
         },
         {
@@ -35459,7 +35725,7 @@
             "dual_net": -0.020488313188018137,
             "dual_gross": -0.02013576222603508,
             "spy": -0.016870057765440816,
-            "dual_2x_cost": -0.020840864150001193
+            "dual_2x_cost": -0.02084086415000108
           }
         },
         {
@@ -36588,10 +36854,10 @@
           "stock_picks": "NFLX,CI",
           "etf_picks": "MTUM,QQQ,VUG,SCHG,IWF",
           "returns": {
-            "dual_net": 0.03169708920254499,
-            "dual_gross": 0.031969672280019346,
+            "dual_net": 0.03169708920254477,
+            "dual_gross": 0.031969672280019124,
             "spy": 0.022589864526055603,
-            "dual_2x_cost": 0.03142450612507042
+            "dual_2x_cost": 0.031424506125070195
           }
         },
         {
@@ -36843,10 +37109,10 @@
           "stock_picks": "OKE,NEM",
           "etf_picks": "MTUM,VUG",
           "returns": {
-            "dual_net": 0.01278305378115574,
+            "dual_net": 0.012783053781155518,
             "dual_gross": 0.013177327232797964,
             "spy": 0.0364710707187641,
-            "dual_2x_cost": 0.012388780329513516
+            "dual_2x_cost": 0.012388780329513294
           }
         },
         {
@@ -37510,10 +37776,10 @@
           "stock_picks": "AMD,ILMN",
           "etf_picks": "VGT,SPMO,QQQ,IWF,SPYG",
           "returns": {
-            "dual_net": -0.07403397261817701,
-            "dual_gross": -0.07359406532735768,
+            "dual_net": -0.0740339726181769,
+            "dual_gross": -0.07359406532735757,
             "spy": -0.06910398550235908,
-            "dual_2x_cost": -0.07447372766265559
+            "dual_2x_cost": -0.07447372766265548
           }
         },
         {
@@ -38055,7 +38321,7 @@
           "stock_picks": "FDX,AMD",
           "etf_picks": "VGT,QQQ,SCHG,VUG,IWF",
           "returns": {
-            "dual_net": -0.00027487213472476846,
+            "dual_net": -0.0002748721347245464,
             "dual_gross": 0.0011476948588313718,
             "spy": -0.024933567233318743,
             "dual_2x_cost": -0.0016957077549054622
@@ -38175,8 +38441,8 @@
           "stock_picks": "FCX,ETSY",
           "etf_picks": "VGT,QQQ,SCHG,MTUM,VUG",
           "returns": {
-            "dual_net": 0.017526704964448747,
-            "dual_gross": 0.018142189867516256,
+            "dual_net": 0.017526704964448303,
+            "dual_gross": 0.018142189867516034,
             "spy": 0.045398953478590576,
             "dual_2x_cost": 0.01691122006138035
           }
@@ -39744,10 +40010,10 @@
           "stock_picks": "MRNA,P",
           "etf_picks": "VGT,QQQ,SPYG,VUG,SCHG",
           "returns": {
-            "dual_net": -0.0024059259072273242,
-            "dual_gross": -0.0015670282068840358,
+            "dual_net": -0.002405918267449958,
+            "dual_gross": -0.0015670205609692456,
             "spy": -0.009060795058476456,
-            "dual_2x_cost": -0.003244422454882767
+            "dual_2x_cost": -0.0032444148212401602
           }
         },
         {
@@ -39764,17 +40030,45 @@
           "cash": 0.0,
           "stock_picks": "MRNA,CRL",
           "etf_picks": "VGT",
-          "returns": null
+          "returns": {
+            "dual_net": -0.009629754553368342,
+            "dual_gross": -0.009109545629268578,
+            "spy": -0.030169889214063828,
+            "dual_2x_cost": -0.010149963477468882
+          }
+        },
+        {
+          "month": "2026-12",
+          "decision_date": "2026-11-30",
+          "weights": {
+            "BIL": 0.15,
+            "BTC-USD": 0.1,
+            "CRL": 0.083333,
+            "GC=F": 0.3,
+            "MRNA": 0.166667,
+            "SPY": 0.16,
+            "UAE": 0.04
+          },
+          "cash": 0.0,
+          "stock_picks": "MRNA,CRL",
+          "etf_picks": "",
+          "returns": {
+            "dual_net": 0.01065227149269754,
+            "dual_gross": 0.011260067675659124,
+            "spy": 0.013266597306259564,
+            "dual_2x_cost": 0.010044639077851913
+          }
         }
       ],
       "latest": {
         "target_weights": {
           "GC=F": 0.3,
-          "VGT": 0.2,
           "MRNA": 0.166667,
+          "SPY": 0.16,
           "BIL": 0.15,
           "BTC-USD": 0.1,
-          "CRL": 0.083333
+          "CRL": 0.083333,
+          "UAE": 0.04
         },
         "overlay_multipliers": {
           "SPY": 1.0,
@@ -39785,23 +40079,24 @@
         },
         "effective_weights_next_session": {
           "GC=F": 0.15,
-          "VGT": 0.2,
           "MRNA": 0.166667,
+          "SPY": 0.16,
           "BIL": 0.15,
           "BTC-USD": 0.0,
-          "CRL": 0.083333
+          "CRL": 0.083333,
+          "UAE": 0.04
         },
         "cash_weight_next_session": 0.25,
         "rebalance_meta": {
           "stock_picks": "MRNA,CRL",
           "n_stock_picks": 2,
-          "etf_picks": "VGT",
-          "n_etf_picks": 1,
-          "country_picks": "NORW",
+          "etf_picks": "",
+          "n_etf_picks": 0,
+          "country_picks": "UAE",
           "n_country_picks": 1,
           "gold_boost_triggered": false,
           "gold_boost_pct": 0.0,
-          "spy_weight": 0.0,
+          "spy_weight": 0.16,
           "gold_weight": 0.3,
           "btc_included": true
         }
@@ -74020,187 +74315,453 @@
         },
         {
           "date": "2026-10-29",
-          "dual_net": 8.36975269,
-          "dual_gross": 9.67972952,
+          "dual_net": 8.36975274,
+          "dual_gross": 9.67972957,
           "spy": 7.20762547,
-          "dual_2x_cost": 7.23646627
+          "dual_2x_cost": 7.23646631
         },
         {
           "date": "2026-10-30",
-          "dual_net": 8.20077101,
-          "dual_gross": 9.48429997,
+          "dual_net": 8.20077108,
+          "dual_gross": 9.48430006,
           "spy": 7.07984118,
-          "dual_2x_cost": 7.09036515
+          "dual_2x_cost": 7.09036521
+        },
+        {
+          "date": "2026-11-02",
+          "dual_net": 8.12212351,
+          "dual_gross": 9.39900354,
+          "spy": 7.04592784,
+          "dual_2x_cost": 7.01813504
+        },
+        {
+          "date": "2026-11-03",
+          "dual_net": 8.2109094,
+          "dual_gross": 9.50174747,
+          "spy": 7.06700661,
+          "dual_2x_cost": 7.09485282
+        },
+        {
+          "date": "2026-11-04",
+          "dual_net": 8.39127685,
+          "dual_gross": 9.71047051,
+          "spy": 7.18373632,
+          "dual_2x_cost": 7.25070408
+        },
+        {
+          "date": "2026-11-05",
+          "dual_net": 8.13460729,
+          "dual_gross": 9.41344989,
+          "spy": 6.86699279,
+          "dual_2x_cost": 7.02892197
+        },
+        {
+          "date": "2026-11-06",
+          "dual_net": 8.2738113,
+          "dual_gross": 9.57453819,
+          "spy": 6.88844608,
+          "dual_2x_cost": 7.14920488
+        },
+        {
+          "date": "2026-11-09",
+          "dual_net": 8.46486079,
+          "dual_gross": 9.79562259,
+          "spy": 7.05145541,
+          "dual_2x_cost": 7.31428623
+        },
+        {
+          "date": "2026-11-10",
+          "dual_net": 8.29878831,
+          "dual_gross": 9.60344184,
+          "spy": 7.02550493,
+          "dual_2x_cost": 7.17078692
+        },
+        {
+          "date": "2026-11-11",
+          "dual_net": 8.32946773,
+          "dual_gross": 9.63894437,
+          "spy": 7.11815794,
+          "dual_2x_cost": 7.19729628
+        },
+        {
+          "date": "2026-11-12",
+          "dual_net": 8.17760761,
+          "dual_gross": 9.46321031,
+          "spy": 7.09295709,
+          "dual_2x_cost": 7.06607754
+        },
+        {
+          "date": "2026-11-13",
+          "dual_net": 8.09196844,
+          "dual_gross": 9.36410779,
+          "spy": 7.06719415,
+          "dual_2x_cost": 6.99207876
+        },
+        {
+          "date": "2026-11-16",
+          "dual_net": 7.96714373,
+          "dual_gross": 9.21965937,
+          "spy": 6.93210286,
+          "dual_2x_cost": 6.88422067
+        },
+        {
+          "date": "2026-11-17",
+          "dual_net": 7.89386561,
+          "dual_gross": 9.13486119,
+          "spy": 6.86174654,
+          "dual_2x_cost": 6.82090278
+        },
+        {
+          "date": "2026-11-18",
+          "dual_net": 7.79482486,
+          "dual_gross": 9.02025023,
+          "spy": 6.84076155,
+          "dual_2x_cost": 6.735324
+        },
+        {
+          "date": "2026-11-19",
+          "dual_net": 7.74547161,
+          "dual_gross": 8.96313815,
+          "spy": 6.70651309,
+          "dual_2x_cost": 6.69267903
+        },
+        {
+          "date": "2026-11-20",
+          "dual_net": 7.49880573,
+          "dual_gross": 8.67769389,
+          "spy": 6.46237419,
+          "dual_2x_cost": 6.47954087
+        },
+        {
+          "date": "2026-11-23",
+          "dual_net": 7.86900605,
+          "dual_gross": 9.10609345,
+          "spy": 6.76665767,
+          "dual_2x_cost": 6.79942222
+        },
+        {
+          "date": "2026-11-24",
+          "dual_net": 7.87163663,
+          "dual_gross": 9.10913759,
+          "spy": 6.73377528,
+          "dual_2x_cost": 6.80169524
+        },
+        {
+          "date": "2026-11-25",
+          "dual_net": 7.80267515,
+          "dual_gross": 9.02933467,
+          "spy": 6.71428897,
+          "dual_2x_cost": 6.74210726
+        },
+        {
+          "date": "2026-11-27",
+          "dual_net": 7.9454152,
+          "dual_gross": 9.1945149,
+          "spy": 6.82314903,
+          "dual_2x_cost": 6.86544556
+        },
+        {
+          "date": "2026-11-30",
+          "dual_net": 8.07845505,
+          "dual_gross": 9.34846996,
+          "spy": 6.86624316,
+          "dual_2x_cost": 6.98040215
+        },
+        {
+          "date": "2026-12-01",
+          "dual_net": 8.04291477,
+          "dual_gross": 9.31223267,
+          "spy": 6.92367113,
+          "dual_2x_cost": 6.94604111
+        },
+        {
+          "date": "2026-12-02",
+          "dual_net": 8.17772313,
+          "dual_gross": 9.46831624,
+          "spy": 6.92189112,
+          "dual_2x_cost": 7.06246463
+        },
+        {
+          "date": "2026-12-03",
+          "dual_net": 8.17233149,
+          "dual_gross": 9.4620737,
+          "spy": 6.92488908,
+          "dual_2x_cost": 7.05780829
+        },
+        {
+          "date": "2026-12-04",
+          "dual_net": 8.1982579,
+          "dual_gross": 9.49209177,
+          "spy": 6.82090074,
+          "dual_2x_cost": 7.08019891
+        },
+        {
+          "date": "2026-12-07",
+          "dual_net": 8.17573726,
+          "dual_gross": 9.46601697,
+          "spy": 6.75588415,
+          "dual_2x_cost": 7.06074959
+        },
+        {
+          "date": "2026-12-08",
+          "dual_net": 8.17362096,
+          "dual_gross": 9.46356667,
+          "spy": 6.78605019,
+          "dual_2x_cost": 7.0589219
+        },
+        {
+          "date": "2026-12-09",
+          "dual_net": 8.1439739,
+          "dual_gross": 9.42924077,
+          "spy": 6.78970384,
+          "dual_2x_cost": 7.03331804
+        },
+        {
+          "date": "2026-12-10",
+          "dual_net": 7.98106941,
+          "dual_gross": 9.240627,
+          "spy": 6.59062639,
+          "dual_2x_cost": 6.89263008
+        },
+        {
+          "date": "2026-12-11",
+          "dual_net": 7.96426416,
+          "dual_gross": 9.22218029,
+          "spy": 6.60739569,
+          "dual_2x_cost": 6.87736278
+        },
+        {
+          "date": "2026-12-14",
+          "dual_net": 7.88262578,
+          "dual_gross": 9.12764753,
+          "spy": 6.53376097,
+          "dual_2x_cost": 6.80686578
+        },
+        {
+          "date": "2026-12-15",
+          "dual_net": 7.83931163,
+          "dual_gross": 9.07749212,
+          "spy": 6.4507572,
+          "dual_2x_cost": 6.76946281
+        },
+        {
+          "date": "2026-12-16",
+          "dual_net": 7.86525771,
+          "dual_gross": 9.10753626,
+          "spy": 6.52176971,
+          "dual_2x_cost": 6.79186797
+        },
+        {
+          "date": "2026-12-17",
+          "dual_net": 8.05720128,
+          "dual_gross": 9.32979637,
+          "spy": 6.73714777,
+          "dual_2x_cost": 6.95761656
+        },
+        {
+          "date": "2026-12-18",
+          "dual_net": 8.06144512,
+          "dual_gross": 9.33573097,
+          "spy": 6.83665351,
+          "dual_2x_cost": 6.96052023
+        },
+        {
+          "date": "2026-12-21",
+          "dual_net": 8.08795252,
+          "dual_gross": 9.36642844,
+          "spy": 6.87509462,
+          "dual_2x_cost": 6.9834076
+        },
+        {
+          "date": "2026-12-22",
+          "dual_net": 8.08756422,
+          "dual_gross": 9.36597877,
+          "spy": 6.84896602,
+          "dual_2x_cost": 6.98307233
+        },
+        {
+          "date": "2026-12-23",
+          "dual_net": 8.12955161,
+          "dual_gross": 9.41460316,
+          "spy": 6.90291552,
+          "dual_2x_cost": 7.01932564
+        },
+        {
+          "date": "2026-12-24",
+          "dual_net": 8.16407145,
+          "dual_gross": 9.45457961,
+          "spy": 6.95733484,
+          "dual_2x_cost": 7.04913122
         }
       ],
       "metrics": {
         "ALL": {
           "dual_net": {
-            "total_return": 7.2007710102110085,
-            "cagr": 0.11458609636953865,
-            "volatility": 0.1352621021169465,
-            "sharpe": 0.869896732546442,
+            "total_return": 7.164071446635159,
+            "cagr": 0.11339823985312436,
+            "volatility": 0.13653147176135555,
+            "sharpe": 0.8552490127522904,
             "max_drawdown": -0.17002491017072696,
-            "sessions": 4888
+            "sessions": 4926
           },
           "dual_gross": {
-            "total_return": 8.484299972949136,
-            "cagr": 0.12297306435144262,
-            "volatility": 0.13535281821891865,
-            "sharpe": 0.9248120835061608,
+            "total_return": 8.454579612660932,
+            "cagr": 0.12178867585286302,
+            "volatility": 0.1366176569575992,
+            "sharpe": 0.9097711530237205,
             "max_drawdown": -0.16642694030621663,
-            "sessions": 4888
+            "sessions": 4926
           },
           "spy": {
-            "total_return": 6.079841184455075,
-            "cagr": 0.10617239502167619,
-            "volatility": 0.19655977701296154,
-            "sharpe": 0.6117948307795096,
+            "total_return": 5.9573348432810205,
+            "cagr": 0.10432513594567094,
+            "volatility": 0.1972256088846645,
+            "sharpe": 0.6019177540946179,
             "max_drawdown": -0.551894507169576,
-            "sessions": 4888
+            "sessions": 4926
           },
           "dual_2x_cost": {
-            "total_return": 6.090365148138973,
-            "cagr": 0.10625710645513231,
-            "volatility": 0.13520097970085335,
-            "sharpe": 0.8147292997139851,
+            "total_return": 6.049131216058822,
+            "cagr": 0.10506590336225585,
+            "volatility": 0.13647461108713846,
+            "sharpe": 0.8004859563480701,
             "max_drawdown": -0.17360827504849763,
-            "sessions": 4888
+            "sessions": 4926
           }
         },
         "10Y": {
           "dual_net": {
-            "total_return": 2.870166139207908,
-            "cagr": 0.14528409747666804,
-            "volatility": 0.14263493084654535,
-            "sharpe": 1.0226388475840809,
-            "max_drawdown": -0.14747045120896163,
-            "sessions": 2514
+            "total_return": 2.671450981815552,
+            "cagr": 0.13930790272149363,
+            "volatility": 0.14453556299989515,
+            "sharpe": 0.9748679992879246,
+            "max_drawdown": -0.14747045120896174,
+            "sessions": 2513
           },
           "dual_gross": {
-            "total_return": 3.181723904707895,
-            "cagr": 0.15420733620043192,
-            "volatility": 0.14278453067516755,
-            "sharpe": 1.0760989565597059,
+            "total_return": 2.967920202135387,
+            "cagr": 0.1482144910394807,
+            "volatility": 0.14468368422281258,
+            "sharpe": 1.0278653583995359,
             "max_drawdown": -0.1462266988034734,
-            "sessions": 2514
+            "sessions": 2513
           },
           "spy": {
-            "total_return": 3.163559477771007,
-            "cagr": 0.1537037942701922,
-            "volatility": 0.17962940456170254,
-            "sharpe": 0.8862148993997836,
-            "max_drawdown": -0.3371725386608829,
-            "sessions": 2514
+            "total_return": 2.8302021981737018,
+            "cagr": 0.14415437983253443,
+            "volatility": 0.18233703747938182,
+            "sharpe": 0.830137786643814,
+            "max_drawdown": -0.33717253866088315,
+            "sessions": 2513
           },
           "dual_2x_cost": {
-            "total_return": 2.581659541832793,
-            "cagr": 0.1364247139668049,
-            "volatility": 0.14251544850647854,
-            "sharpe": 0.9688616889389398,
-            "max_drawdown": -0.1487133888866986,
-            "sessions": 2514
+            "total_return": 2.3969792663374605,
+            "cagr": 0.13046527469337654,
+            "volatility": 0.1444172963949156,
+            "sharpe": 0.9215713535664984,
+            "max_drawdown": -0.14871338888669816,
+            "sessions": 2513
           }
         },
         "5Y": {
           "dual_net": {
-            "total_return": 1.4983561751457164,
-            "cagr": 0.20184296782413913,
-            "volatility": 0.1561533721049288,
-            "sharpe": 1.255897113253559,
-            "max_drawdown": -0.1426965184965613,
+            "total_return": 1.4943493603103621,
+            "cagr": 0.20145568523951307,
+            "volatility": 0.15921587839814574,
+            "sharpe": 1.2327185738671083,
+            "max_drawdown": -0.1426965184965614,
             "sessions": 1255
           },
           "dual_gross": {
-            "total_return": 1.5937338955760305,
-            "cagr": 0.2109184729812117,
-            "volatility": 0.15631512819598012,
-            "sharpe": 1.3029182380059676,
+            "total_return": 1.5871903038929864,
+            "cagr": 0.21030442718447007,
+            "volatility": 0.15935489955179477,
+            "sharpe": 1.2778616653872195,
             "max_drawdown": -0.14143396565213906,
             "sessions": 1255
           },
           "spy": {
-            "total_return": 0.7593800110692,
-            "cagr": 0.12012744008127196,
-            "volatility": 0.1716299797022318,
-            "sharpe": 0.7466754380564121,
-            "max_drawdown": -0.24496390521094535,
+            "total_return": 0.6813310671924406,
+            "cagr": 0.10996798092756022,
+            "volatility": 0.17590673867009102,
+            "sharpe": 0.6809326318817698,
+            "max_drawdown": -0.24496390521094458,
             "sessions": 1255
           },
           "dual_2x_cost": {
-            "total_return": 1.4064307149485575,
-            "cagr": 0.19283000653673854,
-            "volatility": 0.1560197638424513,
-            "sharpe": 1.2085603929666349,
-            "max_drawdown": -0.14395825044866617,
+            "total_return": 1.40478611704454,
+            "cagr": 0.19266627196927555,
+            "volatility": 0.15910398084226393,
+            "sharpe": 1.1872941379784328,
+            "max_drawdown": -0.14395825044866584,
             "sessions": 1255
           }
         },
         "3Y": {
           "dual_net": {
-            "total_return": 1.382466696416747,
-            "cagr": 0.337138250424619,
-            "volatility": 0.1826818409529971,
-            "sharpe": 1.6826097435103748,
+            "total_return": 1.2204867087233429,
+            "cagr": 0.30599891616174335,
+            "volatility": 0.19046695072856543,
+            "sharpe": 1.497555249847761,
             "max_drawdown": -0.14269651849656162,
             "sessions": 753
           },
           "dual_gross": {
-            "total_return": 1.4413264132148815,
-            "cagr": 0.34810398349562655,
-            "volatility": 0.18286882995941048,
-            "sharpe": 1.725787809467612,
-            "max_drawdown": -0.14143396565213895,
+            "total_return": 1.2736199714121592,
+            "cagr": 0.31637518677180076,
+            "volatility": 0.19061775285408497,
+            "sharpe": 1.53807879467319,
+            "max_drawdown": -0.14143396565213928,
             "sessions": 753
           },
           "spy": {
-            "total_return": 0.8855484518031225,
-            "cagr": 0.23645510695086602,
-            "volatility": 0.1522346296565912,
-            "sharpe": 1.4703885921509672,
-            "max_drawdown": -0.18755229084676672,
+            "total_return": 0.6192257168411999,
+            "cagr": 0.17502496960875558,
+            "volatility": 0.161846137814053,
+            "sharpe": 1.0773078377605332,
+            "max_drawdown": -0.1875522908467665,
             "sessions": 753
           },
           "dual_2x_cost": {
-            "total_return": 1.3249878241379776,
-            "cagr": 0.32625441324201665,
-            "volatility": 0.1825238167616563,
-            "sharpe": 1.639083046433112,
-            "max_drawdown": -0.14395825044866606,
+            "total_return": 1.1685628386035942,
+            "cagr": 0.29569797688848465,
+            "volatility": 0.1903412840370239,
+            "sharpe": 1.456775085982174,
+            "max_drawdown": -0.1439582504486655,
             "sessions": 753
           }
         },
         "1Y": {
           "dual_net": {
-            "total_return": 0.33493853824619046,
-            "cagr": 0.33647585325528095,
-            "volatility": 0.22691940797473298,
-            "sharpe": 1.3923097462471306,
-            "max_drawdown": -0.10965154457594739,
+            "total_return": 0.2157786411250191,
+            "cagr": 0.21672540231609472,
+            "volatility": 0.237906340954256,
+            "sharpe": 0.9436059360041988,
+            "max_drawdown": -0.1264293076366444,
             "sessions": 251
           },
           "dual_gross": {
-            "total_return": 0.34904848354659324,
-            "cagr": 0.350658624798148,
-            "volatility": 0.22721951832901452,
-            "sharpe": 1.437276642978424,
-            "max_drawdown": -0.1089219590114262,
+            "total_return": 0.2279335503031128,
+            "cagr": 0.22893848293186525,
+            "volatility": 0.23815169524651095,
+            "sharpe": 0.9848451812989313,
+            "max_drawdown": -0.12590289277662925,
             "sessions": 251
           },
           "spy": {
-            "total_return": 0.123623774326302,
-            "cagr": 0.12414568209397214,
-            "volatility": 0.1278914466825574,
-            "sharpe": 0.9789127645033993,
-            "max_drawdown": -0.08884972983911388,
+            "total_return": 0.08410420118314921,
+            "cagr": 0.08445304525580766,
+            "volatility": 0.15853274906682413,
+            "sharpe": 0.5904762545030205,
+            "max_drawdown": -0.11618690008468091,
             "sessions": 251
           },
           "dual_2x_cost": {
-            "total_return": 0.3209661721458037,
-            "cagr": 0.32243195952069237,
-            "volatility": 0.22665125027603805,
-            "sharpe": 1.3470338230067818,
-            "max_drawdown": -0.11038083926520825,
+            "total_return": 0.20373520416728974,
+            "cagr": 0.204624807182763,
+            "volatility": 0.23769076430195346,
+            "sharpe": 0.9021685054655249,
+            "max_drawdown": -0.1269557224966592,
             "sessions": 251
           }
         }
@@ -75660,7 +76221,7 @@
           "etf_picks": "SCHG,VUG,IWF,SPYG,QQQ",
           "returns": {
             "dual_net": 0.01503958724222465,
-            "dual_gross": 0.016291079529949126,
+            "dual_gross": 0.01629107952994935,
             "spy": 0.012758921421086589,
             "dual_2x_cost": 0.01378847721746923
           }
@@ -76305,10 +76866,10 @@
           "stock_picks": "NFLX,SWKS",
           "etf_picks": "QQQ,VGT,SCHG,IWF,VUG",
           "returns": {
-            "dual_net": 0.039943050459049445,
-            "dual_gross": 0.04052751900965523,
+            "dual_net": 0.03994305045904922,
+            "dual_gross": 0.04052751900965501,
             "spy": 0.01285647879222207,
-            "dual_2x_cost": 0.03935858190844388
+            "dual_2x_cost": 0.03935858190844366
           }
         },
         {
@@ -77848,10 +78409,10 @@
           "stock_picks": "TSLA,ALB",
           "etf_picks": "VGT,QQQ,MTUM,SCHG,IWF",
           "returns": {
-            "dual_net": -0.03671454605710678,
-            "dual_gross": -0.03627830383347075,
+            "dual_net": -0.03671454605710689,
+            "dual_gross": -0.03627830383347086,
             "spy": 0.027805483764332006,
-            "dual_2x_cost": -0.0371507882807427
+            "dual_2x_cost": -0.03715078828074281
           }
         },
         {
@@ -79374,10 +79935,10 @@
           "stock_picks": "MRNA,P",
           "etf_picks": "VGT,QQQ,SPYG,VUG,SCHG",
           "returns": {
-            "dual_net": 0.0021184515763097433,
-            "dual_gross": 0.0027165181404151806,
+            "dual_net": 0.002118460372385611,
+            "dual_gross": 0.002716526941740627,
             "spy": -0.009060795058476456,
-            "dual_2x_cost": 0.0015203850122031959
+            "dual_2x_cost": 0.001520393803029485
           }
         },
         {
@@ -79393,26 +79954,53 @@
           "cash": 0.0,
           "stock_picks": "MRNA,CRL",
           "etf_picks": "VGT",
-          "returns": null
+          "returns": {
+            "dual_net": -0.014915186690991677,
+            "dual_gross": -0.01432157327351491,
+            "spy": -0.030169889214063828,
+            "dual_2x_cost": -0.015508800108468113
+          }
+        },
+        {
+          "month": "2026-12",
+          "decision_date": "2026-11-30",
+          "weights": {
+            "BIL": 0.172222,
+            "CRL": 0.083333,
+            "GC=F": 0.333333,
+            "MRNA": 0.166667,
+            "SPY": 0.204444,
+            "UAE": 0.04
+          },
+          "cash": 0.0,
+          "stock_picks": "MRNA,CRL",
+          "etf_picks": "",
+          "returns": {
+            "dual_net": 0.010598115061346558,
+            "dual_gross": 0.011350483570375491,
+            "spy": 0.013266597306259564,
+            "dual_2x_cost": 0.009846003269638137
+          }
         }
       ],
       "latest": {
         "strategy_id": "dual_momentum_capped_sl",
         "config_hash": "77ac4f3a027f71979de35778e3bafc8089a678d3cdda7ecb47bca0c7f3fd79fc",
-        "run_id": "dashboard_20261031T083017Z",
-        "data_asof": "2026-10-30",
-        "signal_asof": "2026-10-30",
+        "run_id": "dashboard_20261226T022653Z",
+        "data_asof": "2026-12-24",
+        "signal_asof": "2026-12-24",
         "execution_asof": null,
-        "source_hash": "9e31619ca1d47f7050a364c10f4c658d3f30b7ee3ced2ab8a03d30fce8683f4e",
-        "generated_at_utc": "2026-10-31T08:30:17Z",
+        "source_hash": "562901bbd3bdef28d5b9729fb8cf5340747dd9cafbae780349624e3abdca3d90",
+        "generated_at_utc": "2026-12-26T02:26:53Z",
         "has_daily_overlay": true,
         "primary_variant": "no_btc",
         "target_weights": {
           "GC=F": 0.333333,
-          "VGT": 0.244444,
+          "SPY": 0.204444,
           "BIL": 0.172222,
           "MRNA": 0.166667,
-          "CRL": 0.083333
+          "CRL": 0.083333,
+          "UAE": 0.04
         },
         "overlay_multipliers": {
           "SPY": 1.0,
@@ -79422,22 +80010,23 @@
         },
         "effective_weights_next_session": {
           "GC=F": 0.166667,
-          "VGT": 0.244444,
+          "SPY": 0.204444,
           "BIL": 0.172222,
           "MRNA": 0.166667,
-          "CRL": 0.083333
+          "CRL": 0.083333,
+          "UAE": 0.04
         },
         "cash_weight_next_session": 0.166667,
         "rebalance_meta": {
           "stock_picks": "MRNA,CRL",
           "n_stock_picks": 2,
-          "etf_picks": "VGT",
-          "n_etf_picks": 1,
-          "country_picks": "NORW",
+          "etf_picks": "",
+          "n_etf_picks": 0,
+          "country_picks": "UAE",
           "n_country_picks": 1,
           "gold_boost_triggered": false,
           "gold_boost_pct": 0.0,
-          "spy_weight": 0.0,
+          "spy_weight": 0.20444444444444446,
           "gold_weight": 0.3333333333333333,
           "btc_included": false
         },
@@ -79446,11 +80035,12 @@
           "with_btc": {
             "target_weights": {
               "GC=F": 0.3,
-              "VGT": 0.2,
               "MRNA": 0.166667,
+              "SPY": 0.16,
               "BIL": 0.15,
               "BTC-USD": 0.1,
-              "CRL": 0.083333
+              "CRL": 0.083333,
+              "UAE": 0.04
             },
             "overlay_multipliers": {
               "SPY": 1.0,
@@ -79461,23 +80051,24 @@
             },
             "effective_weights_next_session": {
               "GC=F": 0.15,
-              "VGT": 0.2,
               "MRNA": 0.166667,
+              "SPY": 0.16,
               "BIL": 0.15,
               "BTC-USD": 0.0,
-              "CRL": 0.083333
+              "CRL": 0.083333,
+              "UAE": 0.04
             },
             "cash_weight_next_session": 0.25,
             "rebalance_meta": {
               "stock_picks": "MRNA,CRL",
               "n_stock_picks": 2,
-              "etf_picks": "VGT",
-              "n_etf_picks": 1,
-              "country_picks": "NORW",
+              "etf_picks": "",
+              "n_etf_picks": 0,
+              "country_picks": "UAE",
               "n_country_picks": 1,
               "gold_boost_triggered": false,
               "gold_boost_pct": 0.0,
-              "spy_weight": 0.0,
+              "spy_weight": 0.16,
               "gold_weight": 0.3,
               "btc_included": true
             }

@@ -133,10 +133,10 @@
       "stock_picks": "BBBY,AAPL",
       "etf_picks": "QQQ,VGT,VUG,IWF,SPYG",
       "returns": {
-        "dual_net": -0.07260727527946464,
-        "dual_gross": -0.07227407483314718,
+        "dual_net": -0.07260727527946476,
+        "dual_gross": -0.0722740748331473,
         "spy": -0.03873280900170484,
-        "dual_2x_cost": -0.07294041588545619
+        "dual_2x_cost": -0.07294041588545641
       }
     },
     {
@@ -1028,7 +1028,7 @@
         "dual_net": -0.020488313188018137,
         "dual_gross": -0.02013576222603508,
         "spy": -0.016870057765440816,
-        "dual_2x_cost": -0.020840864150001193
+        "dual_2x_cost": -0.02084086415000108
       }
     },
     {
@@ -2157,10 +2157,10 @@
       "stock_picks": "NFLX,CI",
       "etf_picks": "MTUM,QQQ,VUG,SCHG,IWF",
       "returns": {
-        "dual_net": 0.03169708920254499,
-        "dual_gross": 0.031969672280019346,
+        "dual_net": 0.03169708920254477,
+        "dual_gross": 0.031969672280019124,
         "spy": 0.022589864526055603,
-        "dual_2x_cost": 0.03142450612507042
+        "dual_2x_cost": 0.031424506125070195
       }
     },
     {
@@ -2412,10 +2412,10 @@
       "stock_picks": "OKE,NEM",
       "etf_picks": "MTUM,VUG",
       "returns": {
-        "dual_net": 0.01278305378115574,
+        "dual_net": 0.012783053781155518,
         "dual_gross": 0.013177327232797964,
         "spy": 0.0364710707187641,
-        "dual_2x_cost": 0.012388780329513516
+        "dual_2x_cost": 0.012388780329513294
       }
     },
     {
@@ -3079,10 +3079,10 @@
       "stock_picks": "AMD,ILMN",
       "etf_picks": "VGT,SPMO,QQQ,IWF,SPYG",
       "returns": {
-        "dual_net": -0.07403397261817701,
-        "dual_gross": -0.07359406532735768,
+        "dual_net": -0.0740339726181769,
+        "dual_gross": -0.07359406532735757,
         "spy": -0.06910398550235908,
-        "dual_2x_cost": -0.07447372766265559
+        "dual_2x_cost": -0.07447372766265548
       }
     },
     {
@@ -3624,7 +3624,7 @@
       "stock_picks": "FDX,AMD",
       "etf_picks": "VGT,QQQ,SCHG,VUG,IWF",
       "returns": {
-        "dual_net": -0.00027487213472476846,
+        "dual_net": -0.0002748721347245464,
         "dual_gross": 0.0011476948588313718,
         "spy": -0.024933567233318743,
         "dual_2x_cost": -0.0016957077549054622
@@ -3744,8 +3744,8 @@
       "stock_picks": "FCX,ETSY",
       "etf_picks": "VGT,QQQ,SCHG,MTUM,VUG",
       "returns": {
-        "dual_net": 0.017526704964448747,
-        "dual_gross": 0.018142189867516256,
+        "dual_net": 0.017526704964448303,
+        "dual_gross": 0.018142189867516034,
         "spy": 0.045398953478590576,
         "dual_2x_cost": 0.01691122006138035
       }
@@ -5313,10 +5313,10 @@
       "stock_picks": "MRNA,P",
       "etf_picks": "VGT,QQQ,SPYG,VUG,SCHG",
       "returns": {
-        "dual_net": -0.0024059259072273242,
-        "dual_gross": -0.0015670282068840358,
+        "dual_net": -0.002405918267449958,
+        "dual_gross": -0.0015670205609692456,
         "spy": -0.009060795058476456,
-        "dual_2x_cost": -0.003244422454882767
+        "dual_2x_cost": -0.0032444148212401602
       }
     },
     {
@@ -5333,7 +5333,34 @@
       "cash": 0.0,
       "stock_picks": "MRNA,CRL",
       "etf_picks": "VGT",
-      "returns": null
+      "returns": {
+        "dual_net": -0.009629754553368342,
+        "dual_gross": -0.009109545629268578,
+        "spy": -0.030169889214063828,
+        "dual_2x_cost": -0.010149963477468882
+      }
+    },
+    {
+      "month": "2026-12",
+      "decision_date": "2026-11-30",
+      "weights": {
+        "BIL": 0.15,
+        "BTC-USD": 0.1,
+        "CRL": 0.083333,
+        "GC=F": 0.3,
+        "MRNA": 0.166667,
+        "SPY": 0.16,
+        "UAE": 0.04
+      },
+      "cash": 0.0,
+      "stock_picks": "MRNA,CRL",
+      "etf_picks": "",
+      "returns": {
+        "dual_net": 0.01065227149269754,
+        "dual_gross": 0.011260067675659124,
+        "spy": 0.013266597306259564,
+        "dual_2x_cost": 0.010044639077851913
+      }
     }
   ],
   "no_btc": [
@@ -6791,7 +6818,7 @@
       "etf_picks": "SCHG,VUG,IWF,SPYG,QQQ",
       "returns": {
         "dual_net": 0.01503958724222465,
-        "dual_gross": 0.016291079529949126,
+        "dual_gross": 0.01629107952994935,
         "spy": 0.012758921421086589,
         "dual_2x_cost": 0.01378847721746923
       }
@@ -7436,10 +7463,10 @@
       "stock_picks": "NFLX,SWKS",
       "etf_picks": "QQQ,VGT,SCHG,IWF,VUG",
       "returns": {
-        "dual_net": 0.039943050459049445,
-        "dual_gross": 0.04052751900965523,
+        "dual_net": 0.03994305045904922,
+        "dual_gross": 0.04052751900965501,
         "spy": 0.01285647879222207,
-        "dual_2x_cost": 0.03935858190844388
+        "dual_2x_cost": 0.03935858190844366
       }
     },
     {
@@ -8979,10 +9006,10 @@
       "stock_picks": "TSLA,ALB",
       "etf_picks": "VGT,QQQ,MTUM,SCHG,IWF",
       "returns": {
-        "dual_net": -0.03671454605710678,
-        "dual_gross": -0.03627830383347075,
+        "dual_net": -0.03671454605710689,
+        "dual_gross": -0.03627830383347086,
         "spy": 0.027805483764332006,
-        "dual_2x_cost": -0.0371507882807427
+        "dual_2x_cost": -0.03715078828074281
       }
     },
     {
@@ -10505,10 +10532,10 @@
       "stock_picks": "MRNA,P",
       "etf_picks": "VGT,QQQ,SPYG,VUG,SCHG",
       "returns": {
-        "dual_net": 0.0021184515763097433,
-        "dual_gross": 0.0027165181404151806,
+        "dual_net": 0.002118460372385611,
+        "dual_gross": 0.002716526941740627,
         "spy": -0.009060795058476456,
-        "dual_2x_cost": 0.0015203850122031959
+        "dual_2x_cost": 0.001520393803029485
       }
     },
     {
@@ -10524,7 +10551,33 @@
       "cash": 0.0,
       "stock_picks": "MRNA,CRL",
       "etf_picks": "VGT",
-      "returns": null
+      "returns": {
+        "dual_net": -0.014915186690991677,
+        "dual_gross": -0.01432157327351491,
+        "spy": -0.030169889214063828,
+        "dual_2x_cost": -0.015508800108468113
+      }
+    },
+    {
+      "month": "2026-12",
+      "decision_date": "2026-11-30",
+      "weights": {
+        "BIL": 0.172222,
+        "CRL": 0.083333,
+        "GC=F": 0.333333,
+        "MRNA": 0.166667,
+        "SPY": 0.204444,
+        "UAE": 0.04
+      },
+      "cash": 0.0,
+      "stock_picks": "MRNA,CRL",
+      "etf_picks": "",
+      "returns": {
+        "dual_net": 0.010598115061346558,
+        "dual_gross": 0.011350483570375491,
+        "spy": 0.013266597306259564,
+        "dual_2x_cost": 0.009846003269638137
+      }
     }
   ]
 }
