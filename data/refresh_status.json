@@ -1,10 +1,17 @@
 {
-  "checked_at_utc": "2026-12-26T02:26:36.619704+00:00",
-  "expected_session": "2026-12-24",
-  "requested": 1,
-  "fresh_symbols": 567,
+  "checked_at_utc": "2026-12-29T04:18:38.922120+00:00",
+  "expected_session": "2026-12-28",
+  "requested": 567,
+  "fresh_symbols": 566,
   "expected_symbols": 567,
-  "missing": [],
-  "failures": [],
-  "status": "ok"
+  "missing": [
+    "BTC-USD"
+  ],
+  "failures": [
+    {
+      "ticker": "BTC-USD",
+      "error": "Missing completed close 2026-12-28"
+    }
+  ],
+  "status": "blocked"
 }
