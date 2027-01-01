@@ -1,21 +1,16 @@
 {
-  "checked_at_utc": "2026-12-31T02:54:54.737391+00:00",
-  "expected_session": "2026-12-30",
+  "checked_at_utc": "2027-01-01T02:55:22.369837+00:00",
+  "expected_session": "2026-12-31",
   "requested": 567,
-  "fresh_symbols": 565,
+  "fresh_symbols": 566,
   "expected_symbols": 567,
   "missing": [
-    "BTC-USD",
-    "KMI"
+    "BTC-USD"
   ],
   "failures": [
     {
       "ticker": "BTC-USD",
-      "error": "Missing completed close 2026-12-30"
-    },
-    {
-      "ticker": "KMI",
-      "error": "index 347 is out of bounds for axis 0 with size 68"
+      "error": "Missing completed close 2026-12-31"
     }
   ],
   "status": "blocked"
