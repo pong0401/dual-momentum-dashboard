@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-26T02:26:53.494450+00:00",
-  "data_asof": "2026-12-24",
+  "generated_at_utc": "2027-01-02T02:45:19.155272+00:00",
+  "data_asof": "2026-12-31",
   "manifest": {
     "strategy_id": "dual_momentum_capped_sl",
     "config_hash": "77ac4f3a027f71979de35778e3bafc8089a678d3cdda7ecb47bca0c7f3fd79fc",
-    "run_id": "dashboard_20261226T022653Z",
-    "data_asof": "2026-12-24",
-    "signal_asof": "2026-12-24",
+    "run_id": "dashboard_20270102T024519Z",
+    "data_asof": "2026-12-31",
+    "signal_asof": "2026-12-31",
     "execution_asof": null,
-    "source_hash": "562901bbd3bdef28d5b9729fb8cf5340747dd9cafbae780349624e3abdca3d90",
-    "generated_at_utc": "2026-12-26T02:26:53Z",
+    "source_hash": "dc463338c02d9866c081d56253028c8c84d71211918cfb3cc0cd41acb2c29c0a",
+    "generated_at_utc": "2027-01-02T02:45:19Z",
     "research_slug": "country_etf_tactical_dual_momentum_stock_top2_25w_sl25_cap0p75_etf_top5_30_country1",
     "display_name": "Dual Momentum (Capped, Stop-Loss)",
     "has_daily_overlay": true,
-    "month_end_decision_date": "2026-11-30",
+    "month_end_decision_date": "2026-12-31",
     "execution_asof_note": "null until the next trading session actually occurs in the price feed; this producer does not guess a calendar date for a session that has not happened yet",
     "gold_research_ticker": "GC=F",
     "gold_execution_mapping_note": "GC=F is the upstream research signal only. Any GC=F -> tradable-instrument mapping (e.g. GLD) is the downstream execution owner's responsibility and is not applied here.",
@@ -25,7 +25,7 @@
       "manifest": "manifest.json",
       "weights": "weights.json"
     },
-    "calculation_asof": "2026-12-26",
+    "calculation_asof": "2027-01-01",
     "live_authority": false,
     "membership_asof": "2026-12-11"
   },
@@ -34522,176 +34522,204 @@
           "dual_gross": 17.25210424,
           "spy": 6.95733484,
           "dual_2x_cost": 12.53829085
+        },
+        {
+          "date": "2026-12-28",
+          "dual_net": 14.52942141,
+          "dual_gross": 17.04246833,
+          "spy": 6.94182703,
+          "dual_2x_cost": 12.38593402
+        },
+        {
+          "date": "2026-12-29",
+          "dual_net": 14.66507203,
+          "dual_gross": 17.20158144,
+          "spy": 6.92011563,
+          "dual_2x_cost": 12.50157245
+        },
+        {
+          "date": "2026-12-30",
+          "dual_net": 14.70887003,
+          "dual_gross": 17.25295485,
+          "spy": 6.85751875,
+          "dual_2x_cost": 12.53890905
+        },
+        {
+          "date": "2026-12-31",
+          "dual_net": 14.67385162,
+          "dual_gross": 17.21187956,
+          "spy": 6.79924557,
+          "dual_2x_cost": 12.50905681
         }
       ],
       "metrics": {
         "ALL": {
           "dual_net": {
-            "total_return": 13.708144848414014,
-            "cagr": 0.14743714780141803,
-            "volatility": 0.1409272682365033,
-            "sharpe": 1.046677822942526,
+            "total_return": 13.673851616039506,
+            "cagr": 0.14717222793026807,
+            "volatility": 0.14091604235773242,
+            "sharpe": 1.0451105196598844,
             "max_drawdown": -0.17910106239933365,
-            "sessions": 4926
+            "sessions": 4930
           },
           "dual_gross": {
-            "total_return": 16.25210424216223,
-            "cagr": 0.15683996894354246,
-            "volatility": 0.14099595943579038,
-            "sharpe": 1.1041492663268304,
+            "total_return": 16.21187956217551,
+            "cagr": 0.15656521970897508,
+            "volatility": 0.1409847375450826,
+            "sharpe": 1.1025402241824336,
             "max_drawdown": -0.1725295755438826,
-            "sessions": 4926
+            "sessions": 4930
           },
           "spy": {
-            "total_return": 5.9573348432810205,
-            "cagr": 0.10432513594567094,
-            "volatility": 0.1972256088846645,
-            "sharpe": 0.6019177540946179,
+            "total_return": 5.799245565477215,
+            "cagr": 0.10293963840501585,
+            "volatility": 0.19717034664394906,
+            "sharpe": 0.5956612279554145,
             "max_drawdown": -0.551894507169576,
-            "sessions": 4926
+            "sessions": 4930
           },
           "dual_2x_cost": {
-            "total_return": 11.538290851632206,
-            "cagr": 0.13810600950561414,
-            "volatility": 0.14088635186037052,
-            "sharpe": 0.9889553219040917,
+            "total_return": 11.509056809801256,
+            "cagr": 0.13785078232401915,
+            "volatility": 0.1408751031635614,
+            "sharpe": 0.9874302076857798,
             "max_drawdown": -0.1856230319157065,
-            "sessions": 4926
+            "sessions": 4930
           }
         },
         "10Y": {
           "dual_net": {
-            "total_return": 4.891246406287792,
-            "cagr": 0.19463507363954635,
-            "volatility": 0.14994615875020392,
-            "sharpe": 1.2614291429198348,
-            "max_drawdown": -0.17910106239933432,
+            "total_return": 4.8979840732519495,
+            "cagr": 0.19477201111853892,
+            "volatility": 0.14987396256831356,
+            "sharpe": 1.2627301200303362,
+            "max_drawdown": -0.1791010623993331,
             "sessions": 2513
           },
           "dual_gross": {
-            "total_return": 5.428439596665804,
-            "cagr": 0.20513487848916823,
-            "volatility": 0.15006333020163906,
-            "sharpe": 1.3189136444626575,
-            "max_drawdown": -0.1725295755438817,
+            "total_return": 5.435791637662658,
+            "cagr": 0.2052730195296817,
+            "volatility": 0.1499911662875333,
+            "sharpe": 1.3202409906177484,
+            "max_drawdown": -0.17252957554388204,
             "sessions": 2513
           },
           "spy": {
-            "total_return": 2.8302021981737018,
-            "cagr": 0.14415437983253443,
-            "volatility": 0.18233703747938182,
-            "sharpe": 0.830137786643814,
+            "total_return": 2.7796753601854345,
+            "cagr": 0.14263178490870554,
+            "volatility": 0.18236365122112483,
+            "sharpe": 0.8227368855972411,
             "max_drawdown": -0.33717253866088315,
             "sessions": 2513
           },
           "dual_2x_cost": {
-            "total_return": 4.398718969792434,
-            "cagr": 0.18422180318154324,
-            "volatility": 0.14985493827649218,
-            "sharpe": 1.203646255310831,
-            "max_drawdown": -0.18562303191570662,
+            "total_return": 4.404893345797601,
+            "cagr": 0.18435754701819573,
+            "volatility": 0.1497827222904456,
+            "sharpe": 1.2049203323550841,
+            "max_drawdown": -0.1856230319157065,
             "sessions": 2513
           }
         },
         "5Y": {
           "dual_net": {
-            "total_return": 1.6108104941308534,
-            "cagr": 0.21251511695313852,
-            "volatility": 0.15761854240550305,
-            "sharpe": 1.3017812591473796,
-            "max_drawdown": -0.14582300185014896,
-            "sessions": 1255
+            "total_return": 1.6022112275370253,
+            "cagr": 0.211897713961275,
+            "volatility": 0.1576608513296434,
+            "sharpe": 1.2982427291674534,
+            "max_drawdown": -0.13511663242535643,
+            "sessions": 1254
           },
           "dual_gross": {
-            "total_return": 1.7219272947013669,
-            "cagr": 0.2227053691185894,
-            "volatility": 0.1577403337373514,
-            "sharpe": 1.353992033708546,
-            "max_drawdown": -0.14035252190161496,
-            "sessions": 1255
+            "total_return": 1.7129620409961412,
+            "cagr": 0.22209093345381925,
+            "volatility": 0.1577828127534749,
+            "sharpe": 1.350483204624978,
+            "max_drawdown": -0.13396261732473858,
+            "sessions": 1254
           },
           "spy": {
-            "total_return": 0.6813310671924406,
-            "cagr": 0.10996798092756022,
-            "volatility": 0.17590673867009102,
-            "sharpe": 0.6809326318817698,
-            "max_drawdown": -0.24496390521094458,
-            "sessions": 1255
+            "total_return": 0.6280432437120622,
+            "cagr": 0.10289898845972245,
+            "volatility": 0.17596652497079032,
+            "sharpe": 0.6444374799720399,
+            "max_drawdown": -0.24496390521094447,
+            "sessions": 1254
           },
           "dual_2x_cost": {
-            "total_return": 1.5041785001571464,
-            "cagr": 0.2024048465257764,
-            "volatility": 0.15752126576497794,
-            "sharpe": 1.2492952806380535,
-            "max_drawdown": -0.15126100146153143,
-            "sessions": 1255
+            "total_return": 1.4959304489983998,
+            "cagr": 0.20178456700811642,
+            "volatility": 0.15756341599350643,
+            "sharpe": 1.2457274297236256,
+            "max_drawdown": -0.13937614730120151,
+            "sessions": 1254
           }
         },
         "3Y": {
           "dual_net": {
-            "total_return": 1.3127273450033936,
-            "cagr": 0.32390973848266724,
-            "volatility": 0.18775551601203197,
-            "sharpe": 1.5890742451577786,
-            "max_drawdown": -0.13511663242535632,
+            "total_return": 1.3066920869950231,
+            "cagr": 0.3227525269487783,
+            "volatility": 0.18781610898387535,
+            "sharpe": 1.5839614598784146,
+            "max_drawdown": -0.1351166324253562,
             "sessions": 753
           },
           "dual_gross": {
-            "total_return": 1.3761244483606396,
-            "cagr": 0.3359459566814038,
-            "volatility": 0.18788752012714421,
-            "sharpe": 1.6363095235826217,
+            "total_return": 1.3699237502382067,
+            "cagr": 0.3347782244525461,
+            "volatility": 0.18794823648163772,
+            "sharpe": 1.6311840301309428,
             "max_drawdown": -0.13396261732473846,
             "sessions": 753
           },
           "spy": {
-            "total_return": 0.6192257168411999,
-            "cagr": 0.17502496960875558,
-            "volatility": 0.161846137814053,
-            "sharpe": 1.0773078377605332,
-            "max_drawdown": -0.1875522908467665,
+            "total_return": 0.5769058079246019,
+            "cagr": 0.16465673145402748,
+            "volatility": 0.16202698786129666,
+            "sharpe": 1.0215493027805158,
+            "max_drawdown": -0.18755229084676706,
             "sessions": 753
           },
           "dual_2x_cost": {
-            "total_return": 1.2509912842801287,
-            "cagr": 0.31197602165611005,
-            "volatility": 0.18764611958303043,
-            "sharpe": 1.5415867477488217,
-            "max_drawdown": -0.13626997618049563,
+            "total_return": 1.245117131754292,
+            "cagr": 0.3108292412221312,
+            "volatility": 0.18770658171555007,
+            "sharpe": 1.536487382986377,
+            "max_drawdown": -0.13626997618049597,
             "sessions": 753
           }
         },
         "1Y": {
           "dual_net": {
-            "total_return": 0.237329346447259,
-            "cagr": 0.23837957615807115,
-            "volatility": 0.2294438326278137,
-            "sharpe": 1.0467273202119785,
-            "max_drawdown": -0.1200093562086163,
+            "total_return": 0.26152658710280297,
+            "cagr": 0.2626947814060685,
+            "volatility": 0.2291085055108813,
+            "sharpe": 1.1328728291165526,
+            "max_drawdown": -0.12000935620861641,
             "sessions": 251
           },
           "dual_gross": {
-            "total_return": 0.2502113541817179,
-            "cagr": 0.2513241518150564,
-            "volatility": 0.2296770062721524,
-            "sharpe": 1.0912057431110311,
-            "max_drawdown": -0.11926471232257796,
+            "total_return": 0.2746605156715778,
+            "cagr": 0.2758935198577337,
+            "volatility": 0.2293384975553203,
+            "sharpe": 1.1773450333461355,
+            "max_drawdown": -0.11926471232257818,
             "sessions": 251
           },
           "spy": {
-            "total_return": 0.08410420118314921,
-            "cagr": 0.08445304525580766,
-            "volatility": 0.15853274906682413,
-            "sharpe": 0.5904762545030205,
-            "max_drawdown": -0.11618690008468091,
+            "total_return": 0.07261445455118198,
+            "cagr": 0.07291405531118667,
+            "volatility": 0.15887294287215029,
+            "sharpe": 0.5221958693989068,
+            "max_drawdown": -0.11618690008468036,
             "sessions": 251
           },
           "dual_2x_cost": {
-            "total_return": 0.22457244815245336,
-            "cagr": 0.2255612467049748,
-            "volatility": 0.22923638792074133,
-            "sharpe": 1.0020459225960854,
-            "max_drawdown": -0.12075364325642435,
+            "total_return": 0.2485202146167127,
+            "cagr": 0.24962476796400024,
+            "volatility": 0.2289042861746673,
+            "sharpe": 1.0881887130049748,
+            "max_drawdown": -0.12075364325642457,
             "sessions": 251
           }
         }
@@ -40053,51 +40081,60 @@
           "stock_picks": "MRNA,CRL",
           "etf_picks": "",
           "returns": {
-            "dual_net": 0.01065227149269754,
-            "dual_gross": 0.011260067675659124,
-            "spy": 0.013266597306259564,
-            "dual_2x_cost": 0.010044639077851913
+            "dual_net": 0.00829585376950237,
+            "dual_gross": 0.008902232826378143,
+            "spy": -0.009757533082629943,
+            "dual_2x_cost": 0.007689638098903995
           }
+        },
+        {
+          "month": "2027-01",
+          "decision_date": "2026-12-31",
+          "weights": {
+            "BIL": 0.2,
+            "BTC-USD": 0.1,
+            "GC=F": 0.46,
+            "SPY": 0.2,
+            "UAE": 0.04
+          },
+          "cash": 0.0,
+          "stock_picks": "",
+          "etf_picks": "",
+          "returns": null
         }
       ],
       "latest": {
         "target_weights": {
-          "GC=F": 0.3,
-          "MRNA": 0.166667,
-          "SPY": 0.16,
-          "BIL": 0.15,
+          "GC=F": 0.46,
+          "SPY": 0.2,
+          "BIL": 0.2,
           "BTC-USD": 0.1,
-          "CRL": 0.083333,
           "UAE": 0.04
         },
         "overlay_multipliers": {
           "SPY": 1.0,
           "GC=F": 0.5,
-          "BTC-USD": 0.0,
-          "MRNA": 1.0,
-          "CRL": 1.0
+          "BTC-USD": 0.0
         },
         "effective_weights_next_session": {
-          "GC=F": 0.15,
-          "MRNA": 0.166667,
-          "SPY": 0.16,
-          "BIL": 0.15,
+          "GC=F": 0.23,
+          "SPY": 0.2,
+          "BIL": 0.2,
           "BTC-USD": 0.0,
-          "CRL": 0.083333,
           "UAE": 0.04
         },
-        "cash_weight_next_session": 0.25,
+        "cash_weight_next_session": 0.33,
         "rebalance_meta": {
-          "stock_picks": "MRNA,CRL",
-          "n_stock_picks": 2,
+          "stock_picks": "",
+          "n_stock_picks": 0,
           "etf_picks": "",
           "n_etf_picks": 0,
           "country_picks": "UAE",
           "n_country_picks": 1,
-          "gold_boost_triggered": false,
-          "gold_boost_pct": 0.0,
-          "spy_weight": 0.16,
-          "gold_weight": 0.3,
+          "gold_boost_triggered": true,
+          "gold_boost_pct": 0.16,
+          "spy_weight": 0.20000000000000004,
+          "gold_weight": 0.45999999999999996,
           "btc_included": true
         }
       }
@@ -74592,176 +74629,204 @@
           "dual_gross": 9.45457961,
           "spy": 6.95733484,
           "dual_2x_cost": 7.04913122
+        },
+        {
+          "date": "2026-12-28",
+          "dual_net": 8.06247129,
+          "dual_gross": 9.33691935,
+          "spy": 6.94182703,
+          "dual_2x_cost": 6.96140626
+        },
+        {
+          "date": "2026-12-29",
+          "dual_net": 8.13519285,
+          "dual_gross": 9.42113613,
+          "spy": 6.92011563,
+          "dual_2x_cost": 7.02419648
+        },
+        {
+          "date": "2026-12-30",
+          "dual_net": 8.15509398,
+          "dual_gross": 9.44418306,
+          "spy": 6.85751875,
+          "dual_2x_cost": 7.04137977
+        },
+        {
+          "date": "2026-12-31",
+          "dual_net": 8.13480503,
+          "dual_gross": 9.420687,
+          "spy": 6.79924557,
+          "dual_2x_cost": 7.02386161
         }
       ],
       "metrics": {
         "ALL": {
           "dual_net": {
-            "total_return": 7.164071446635159,
-            "cagr": 0.11339823985312436,
-            "volatility": 0.13653147176135555,
-            "sharpe": 0.8552490127522904,
+            "total_return": 7.134805026965163,
+            "cagr": 0.11309686014746023,
+            "volatility": 0.13652334233725152,
+            "sharpe": 0.8533080506460449,
             "max_drawdown": -0.17002491017072696,
-            "sessions": 4926
+            "sessions": 4930
           },
           "dual_gross": {
-            "total_return": 8.454579612660932,
-            "cagr": 0.12178867585286302,
-            "volatility": 0.1366176569575992,
-            "sharpe": 0.9097711530237205,
+            "total_return": 8.420687002024657,
+            "cagr": 0.12147819361360224,
+            "volatility": 0.13660952279100114,
+            "sharpe": 0.9077900140447381,
             "max_drawdown": -0.16642694030621663,
-            "sessions": 4926
+            "sessions": 4930
           },
           "spy": {
-            "total_return": 5.9573348432810205,
-            "cagr": 0.10432513594567094,
-            "volatility": 0.1972256088846645,
-            "sharpe": 0.6019177540946179,
+            "total_return": 5.799245565477215,
+            "cagr": 0.10293963840501585,
+            "volatility": 0.19717034664394906,
+            "sharpe": 0.5956612279554145,
             "max_drawdown": -0.551894507169576,
-            "sessions": 4926
+            "sessions": 4930
           },
           "dual_2x_cost": {
-            "total_return": 6.049131216058822,
-            "cagr": 0.10506590336225585,
-            "volatility": 0.13647461108713846,
-            "sharpe": 0.8004859563480701,
+            "total_return": 6.023861614509331,
+            "cagr": 0.10477351244504085,
+            "volatility": 0.1364664656510524,
+            "sharpe": 0.7985857412072371,
             "max_drawdown": -0.17360827504849763,
-            "sessions": 4926
+            "sessions": 4930
           }
         },
         "10Y": {
           "dual_net": {
-            "total_return": 2.671450981815552,
-            "cagr": 0.13930790272149363,
-            "volatility": 0.14453556299989515,
-            "sharpe": 0.9748679992879246,
-            "max_drawdown": -0.14747045120896174,
+            "total_return": 2.6879537568765883,
+            "cagr": 0.13982040032533583,
+            "volatility": 0.14443243041455173,
+            "sharpe": 0.9785762037894595,
+            "max_drawdown": -0.14747045120896152,
             "sessions": 2513
           },
           "dual_gross": {
-            "total_return": 2.967920202135387,
-            "cagr": 0.1482144910394807,
-            "volatility": 0.14468368422281258,
-            "sharpe": 1.0278653583995359,
-            "max_drawdown": -0.1462266988034734,
+            "total_return": 2.9857555742757698,
+            "cagr": 0.14873099511528665,
+            "volatility": 0.1445805639762424,
+            "sharpe": 1.0316074800638542,
+            "max_drawdown": -0.14622669880347283,
             "sessions": 2513
           },
           "spy": {
-            "total_return": 2.8302021981737018,
-            "cagr": 0.14415437983253443,
-            "volatility": 0.18233703747938182,
-            "sharpe": 0.830137786643814,
+            "total_return": 2.7796753601854345,
+            "cagr": 0.14263178490870554,
+            "volatility": 0.18236365122112483,
+            "sharpe": 0.8227368855972411,
             "max_drawdown": -0.33717253866088315,
             "sessions": 2513
           },
           "dual_2x_cost": {
-            "total_return": 2.3969792663374605,
-            "cagr": 0.13046527469337654,
-            "volatility": 0.1444172963949156,
-            "sharpe": 0.9215713535664984,
+            "total_return": 2.4122483207241303,
+            "cagr": 0.13097379459666425,
+            "volatility": 0.1443141727833079,
+            "sharpe": 0.9252444515554649,
             "max_drawdown": -0.14871338888669816,
             "sessions": 2513
           }
         },
         "5Y": {
           "dual_net": {
-            "total_return": 1.4943493603103621,
-            "cagr": 0.20145568523951307,
-            "volatility": 0.15921587839814574,
-            "sharpe": 1.2327185738671083,
-            "max_drawdown": -0.1426965184965614,
-            "sessions": 1255
+            "total_return": 1.4820110614185253,
+            "cagr": 0.20043471214070196,
+            "volatility": 0.15924432065667665,
+            "sharpe": 1.2271859934484488,
+            "max_drawdown": -0.1426965184965615,
+            "sessions": 1254
           },
           "dual_gross": {
-            "total_return": 1.5871903038929864,
-            "cagr": 0.21030442718447007,
-            "volatility": 0.15935489955179477,
-            "sharpe": 1.2778616653872195,
-            "max_drawdown": -0.14143396565213906,
-            "sessions": 1255
+            "total_return": 1.5743927672818772,
+            "cagr": 0.2092830109381456,
+            "volatility": 0.1593835827213518,
+            "sharpe": 1.2723607819528182,
+            "max_drawdown": -0.14143396565213873,
+            "sessions": 1254
           },
           "spy": {
-            "total_return": 0.6813310671924406,
-            "cagr": 0.10996798092756022,
-            "volatility": 0.17590673867009102,
-            "sharpe": 0.6809326318817698,
-            "max_drawdown": -0.24496390521094458,
-            "sessions": 1255
+            "total_return": 0.6280432437120622,
+            "cagr": 0.10289898845972245,
+            "volatility": 0.17596652497079032,
+            "sharpe": 0.6444374799720399,
+            "max_drawdown": -0.24496390521094447,
+            "sessions": 1254
           },
           "dual_2x_cost": {
-            "total_return": 1.40478611704454,
-            "cagr": 0.19266627196927555,
-            "volatility": 0.15910398084226393,
-            "sharpe": 1.1872941379784328,
-            "max_drawdown": -0.14395825044866584,
-            "sessions": 1255
+            "total_return": 1.3928908427276574,
+            "cagr": 0.19164579049276664,
+            "volatility": 0.15913219761937594,
+            "sharpe": 1.1817305521047878,
+            "max_drawdown": -0.14395825044866573,
+            "sessions": 1254
           }
         },
         "3Y": {
           "dual_net": {
-            "total_return": 1.2204867087233429,
-            "cagr": 0.30599891616174335,
-            "volatility": 0.19046695072856543,
-            "sharpe": 1.497555249847761,
-            "max_drawdown": -0.14269651849656162,
+            "total_return": 1.20200221793688,
+            "cagr": 0.3023504165643778,
+            "volatility": 0.1905568664987142,
+            "sharpe": 1.4822419272816592,
+            "max_drawdown": -0.14269651849656106,
             "sessions": 753
           },
           "dual_gross": {
-            "total_return": 1.2736199714121592,
-            "cagr": 0.31637518677180076,
-            "volatility": 0.19061775285408497,
-            "sharpe": 1.53807879467319,
-            "max_drawdown": -0.14143396565213928,
+            "total_return": 1.254693171603643,
+            "cagr": 0.3126976995400097,
+            "volatility": 0.190708058596906,
+            "sharpe": 1.5227553610447397,
+            "max_drawdown": -0.14143396565213906,
             "sessions": 753
           },
           "spy": {
-            "total_return": 0.6192257168411999,
-            "cagr": 0.17502496960875558,
-            "volatility": 0.161846137814053,
-            "sharpe": 1.0773078377605332,
-            "max_drawdown": -0.1875522908467665,
+            "total_return": 0.5769058079246019,
+            "cagr": 0.16465673145402748,
+            "volatility": 0.16202698786129666,
+            "sharpe": 1.0215493027805158,
+            "max_drawdown": -0.18755229084676706,
             "sessions": 753
           },
           "dual_2x_cost": {
-            "total_return": 1.1685628386035942,
-            "cagr": 0.29569797688848465,
-            "volatility": 0.1903412840370239,
-            "sharpe": 1.456775085982174,
-            "max_drawdown": -0.1439582504486655,
+            "total_return": 1.1505105892239662,
+            "cagr": 0.29207825447640423,
+            "volatility": 0.19043079739933116,
+            "sharpe": 1.4414739592415682,
+            "max_drawdown": -0.14395825044866595,
             "sessions": 753
           }
         },
         "1Y": {
           "dual_net": {
-            "total_return": 0.2157786411250191,
-            "cagr": 0.21672540231609472,
-            "volatility": 0.237906340954256,
-            "sharpe": 0.9436059360041988,
-            "max_drawdown": -0.1264293076366444,
+            "total_return": 0.2403217728748679,
+            "cagr": 0.24138648913133487,
+            "volatility": 0.23742067368805145,
+            "sharpe": 1.0296376966842173,
+            "max_drawdown": -0.12642930763664417,
             "sessions": 251
           },
           "dual_gross": {
-            "total_return": 0.2279335503031128,
-            "cagr": 0.22893848293186525,
-            "volatility": 0.23815169524651095,
-            "sharpe": 0.9848451812989313,
+            "total_return": 0.25272205528725866,
+            "cagr": 0.25384710944732913,
+            "volatility": 0.23766316444415989,
+            "sharpe": 1.0708853016446391,
             "max_drawdown": -0.12590289277662925,
             "sessions": 251
           },
           "spy": {
-            "total_return": 0.08410420118314921,
-            "cagr": 0.08445304525580766,
-            "volatility": 0.15853274906682413,
-            "sharpe": 0.5904762545030205,
-            "max_drawdown": -0.11618690008468091,
+            "total_return": 0.07261445455118198,
+            "cagr": 0.07291405531118667,
+            "volatility": 0.15887294287215029,
+            "sharpe": 0.5221958693989068,
+            "max_drawdown": -0.11618690008468036,
             "sessions": 251
           },
           "dual_2x_cost": {
-            "total_return": 0.20373520416728974,
-            "cagr": 0.204624807182763,
-            "volatility": 0.23769076430195346,
-            "sharpe": 0.9021685054655249,
-            "max_drawdown": -0.1269557224966592,
+            "total_return": 0.22803521299165008,
+            "cagr": 0.22904063419942156,
+            "volatility": 0.23720802706930696,
+            "sharpe": 0.9881814058032258,
+            "max_drawdown": -0.12695572249665898,
             "sessions": 251
           }
         }
@@ -79976,100 +80041,102 @@
           "stock_picks": "MRNA,CRL",
           "etf_picks": "",
           "returns": {
-            "dual_net": 0.010598115061346558,
-            "dual_gross": 0.011350483570375491,
-            "spy": 0.013266597306259564,
-            "dual_2x_cost": 0.009846003269638137
+            "dual_net": 0.006975340720575041,
+            "dual_gross": 0.007725012152211441,
+            "spy": -0.009757533082629943,
+            "dual_2x_cost": 0.006225925085983963
           }
+        },
+        {
+          "month": "2027-01",
+          "decision_date": "2026-12-31",
+          "weights": {
+            "BIL": 0.222222,
+            "GC=F": 0.493333,
+            "SPY": 0.244444,
+            "UAE": 0.04
+          },
+          "cash": 0.0,
+          "stock_picks": "",
+          "etf_picks": "",
+          "returns": null
         }
       ],
       "latest": {
         "strategy_id": "dual_momentum_capped_sl",
         "config_hash": "77ac4f3a027f71979de35778e3bafc8089a678d3cdda7ecb47bca0c7f3fd79fc",
-        "run_id": "dashboard_20261226T022653Z",
-        "data_asof": "2026-12-24",
-        "signal_asof": "2026-12-24",
+        "run_id": "dashboard_20270102T024519Z",
+        "data_asof": "2026-12-31",
+        "signal_asof": "2026-12-31",
         "execution_asof": null,
-        "source_hash": "562901bbd3bdef28d5b9729fb8cf5340747dd9cafbae780349624e3abdca3d90",
-        "generated_at_utc": "2026-12-26T02:26:53Z",
+        "source_hash": "dc463338c02d9866c081d56253028c8c84d71211918cfb3cc0cd41acb2c29c0a",
+        "generated_at_utc": "2027-01-02T02:45:19Z",
         "has_daily_overlay": true,
         "primary_variant": "no_btc",
         "target_weights": {
-          "GC=F": 0.333333,
-          "SPY": 0.204444,
-          "BIL": 0.172222,
-          "MRNA": 0.166667,
-          "CRL": 0.083333,
+          "GC=F": 0.493333,
+          "SPY": 0.244444,
+          "BIL": 0.222222,
           "UAE": 0.04
         },
         "overlay_multipliers": {
           "SPY": 1.0,
-          "GC=F": 0.5,
-          "MRNA": 1.0,
-          "CRL": 1.0
+          "GC=F": 0.5
         },
         "effective_weights_next_session": {
-          "GC=F": 0.166667,
-          "SPY": 0.204444,
-          "BIL": 0.172222,
-          "MRNA": 0.166667,
-          "CRL": 0.083333,
+          "GC=F": 0.246667,
+          "SPY": 0.244444,
+          "BIL": 0.222222,
           "UAE": 0.04
         },
-        "cash_weight_next_session": 0.166667,
+        "cash_weight_next_session": 0.246667,
         "rebalance_meta": {
-          "stock_picks": "MRNA,CRL",
-          "n_stock_picks": 2,
+          "stock_picks": "",
+          "n_stock_picks": 0,
           "etf_picks": "",
           "n_etf_picks": 0,
           "country_picks": "UAE",
           "n_country_picks": 1,
-          "gold_boost_triggered": false,
-          "gold_boost_pct": 0.0,
-          "spy_weight": 0.20444444444444446,
-          "gold_weight": 0.3333333333333333,
+          "gold_boost_triggered": true,
+          "gold_boost_pct": 0.16,
+          "spy_weight": 0.2444444444444445,
+          "gold_weight": 0.4933333333333333,
           "btc_included": false
         },
         "research_context": {
           "note": "with_btc reflects the upstream strategy's original allocation including BTC-USD; the Webull paper executor is authorized to use the no_btc variant only. Gold signal is GC=F in both variants; no ETF substitution is applied here.",
           "with_btc": {
             "target_weights": {
-              "GC=F": 0.3,
-              "MRNA": 0.166667,
-              "SPY": 0.16,
-              "BIL": 0.15,
+              "GC=F": 0.46,
+              "SPY": 0.2,
+              "BIL": 0.2,
               "BTC-USD": 0.1,
-              "CRL": 0.083333,
               "UAE": 0.04
             },
             "overlay_multipliers": {
               "SPY": 1.0,
               "GC=F": 0.5,
-              "BTC-USD": 0.0,
-              "MRNA": 1.0,
-              "CRL": 1.0
+              "BTC-USD": 0.0
             },
             "effective_weights_next_session": {
-              "GC=F": 0.15,
-              "MRNA": 0.166667,
-              "SPY": 0.16,
-              "BIL": 0.15,
+              "GC=F": 0.23,
+              "SPY": 0.2,
+              "BIL": 0.2,
               "BTC-USD": 0.0,
-              "CRL": 0.083333,
               "UAE": 0.04
             },
-            "cash_weight_next_session": 0.25,
+            "cash_weight_next_session": 0.33,
             "rebalance_meta": {
-              "stock_picks": "MRNA,CRL",
-              "n_stock_picks": 2,
+              "stock_picks": "",
+              "n_stock_picks": 0,
               "etf_picks": "",
               "n_etf_picks": 0,
               "country_picks": "UAE",
               "n_country_picks": 1,
-              "gold_boost_triggered": false,
-              "gold_boost_pct": 0.0,
-              "spy_weight": 0.16,
-              "gold_weight": 0.3,
+              "gold_boost_triggered": true,
+              "gold_boost_pct": 0.16,
+              "spy_weight": 0.20000000000000004,
+              "gold_weight": 0.45999999999999996,
               "btc_included": true
             }
           }

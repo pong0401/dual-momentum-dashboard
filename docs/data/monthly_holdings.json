@@ -5356,11 +5356,26 @@
       "stock_picks": "MRNA,CRL",
       "etf_picks": "",
       "returns": {
-        "dual_net": 0.01065227149269754,
-        "dual_gross": 0.011260067675659124,
-        "spy": 0.013266597306259564,
-        "dual_2x_cost": 0.010044639077851913
+        "dual_net": 0.00829585376950237,
+        "dual_gross": 0.008902232826378143,
+        "spy": -0.009757533082629943,
+        "dual_2x_cost": 0.007689638098903995
       }
+    },
+    {
+      "month": "2027-01",
+      "decision_date": "2026-12-31",
+      "weights": {
+        "BIL": 0.2,
+        "BTC-USD": 0.1,
+        "GC=F": 0.46,
+        "SPY": 0.2,
+        "UAE": 0.04
+      },
+      "cash": 0.0,
+      "stock_picks": "",
+      "etf_picks": "",
+      "returns": null
     }
   ],
   "no_btc": [
@@ -10573,11 +10588,25 @@
       "stock_picks": "MRNA,CRL",
       "etf_picks": "",
       "returns": {
-        "dual_net": 0.010598115061346558,
-        "dual_gross": 0.011350483570375491,
-        "spy": 0.013266597306259564,
-        "dual_2x_cost": 0.009846003269638137
+        "dual_net": 0.006975340720575041,
+        "dual_gross": 0.007725012152211441,
+        "spy": -0.009757533082629943,
+        "dual_2x_cost": 0.006225925085983963
       }
+    },
+    {
+      "month": "2027-01",
+      "decision_date": "2026-12-31",
+      "weights": {
+        "BIL": 0.222222,
+        "GC=F": 0.493333,
+        "SPY": 0.244444,
+        "UAE": 0.04
+      },
+      "cash": 0.0,
+      "stock_picks": "",
+      "etf_picks": "",
+      "returns": null
     }
   ]
 }
